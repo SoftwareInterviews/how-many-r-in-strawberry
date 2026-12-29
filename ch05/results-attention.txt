@@ -1,0 +1,25 @@
+Check that the model works
+  The capital of France is -> [(' Paris', 71.54), (' a', 4.45), (' not', 2.79)]
+  Once upon a -> [(' time', 99.41), (' Time', 0.14), (' midnight', 0.03)]
+
+Where 'bank' looks (average of all layers and heads, without the start marker)
+  The:4% ducks:9% climbed:8% out:5% of:4% the:4% river:15% onto:18% the:14% bank:20%
+  She:5% needed:4% a:3% loan:13% ,:6% so:5% she:6% went:8% to:11% the:13% bank:27%
+
+How alike the vectors for 'bank' are, layer by layer
+  river and river: [1.0, 0.92, 0.85, 0.86, 0.82, 0.8, 0.85, 0.83, 0.82, 0.84, 0.87, 0.89, 0.9, 0.89, 0.89, 0.9, 0.9]
+  river and money: [1.0, 0.92, 0.72, 0.57, 0.41, 0.37, 0.41, 0.47, 0.51, 0.57, 0.63, 0.63, 0.67, 0.69, 0.73, 0.74, 0.71]
+
+Trophy and suitcase
+  too big: {'trophy': '81.4%', 'suitcase': '0.3%'}
+  too small: {'trophy': '79.2%', 'suitcase': '0.3%'}
+
+An induction head: layer 11, head 24
+  looks at [(' Pri', '84%'), ('un', '10%'), (' cooked', '3%')]
+  next token [(' Pri', 96.85), (' for', 1.46)]
+
+Attention spent on the start marker, in random text
+  63%
+
+Spelled out: where the last 'r' of the question looks (layer 1, head 10)
+  s:1% t:2% r:17% a:1% w:1% b:3% e:1% r:15% r:13% y:0%

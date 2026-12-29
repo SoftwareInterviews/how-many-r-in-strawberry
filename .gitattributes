@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Read byte by byte by the tiny model, so never change the line endings
+ch06/*.txt -text

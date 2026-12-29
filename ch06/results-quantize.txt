@@ -1,0 +1,7 @@
+1,235,814,400 parameters; bias tensors: 0
+Guessing blindly gives a loss of 11.8
+  8 bits: Paris  71.5%   loss 3.4
+  6 bits: Paris  66.6%   loss 3.5
+  4 bits: Paris  51.4%   loss 3.6
+  3 bits: Paris  42.6%   loss 4.4
+  2 bits: Paris   0.0%   loss 12.7

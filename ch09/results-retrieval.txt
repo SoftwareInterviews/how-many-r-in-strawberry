@@ -1,0 +1,33 @@
+173 chunks, 768 numbers each
+
+Why does the chatbot give a different reply every time I ask?  (answered in Chapter 3)
+  by meaning       chapters [8, 3, 1]  first: 'One popular check is weaker than it looks: asking *"Are you sure?"* Researchers have found that'
+  by shared words  chapters [3, 3, 2]  first: 'You just did, in a small way, the one thing a large language model does. Here is the secret at '
+  similarity of the top three: [0.73, 0.72, 0.72]
+
+Does it cost more to use AI in Tamil than in English?  (answered in Chapter 2)
+  by meaning       chapters [2, 2, 2]  first: "That gap isn't just untidy. It costs something real: - **Money.** Companies that sell access to"
+  by shared words  chapters [2, 6, 2]  first: "That gap isn't just untidy. It costs something real: - **Money.** Companies that sell access to"
+  similarity of the top three: [0.78, 0.76, 0.74]
+
+How can a file be shrunk so it runs on my own laptop?  (answered in Chapter 6)
+  by meaning       chapters [6, 6, 6]  first: 'Big models are expensive to run. There are two popular ways of slimming them down. **Use roughe'
+  by shared words  chapters [6, 5, 6]  first: 'Big models are expensive to run. There are two popular ways of slimming them down. **Use roughe'
+  similarity of the top three: [0.68, 0.63, 0.63]
+
+Who got in trouble for trusting made-up legal precedents?  (answered in Chapter 8)
+  by meaning       chapters [8, 7, 6]  first: 'In 2023, a lawyer in New York handed a court a legal brief that cited a number of earlier cases'
+  by shared words  chapters [8, 1, 2]  first: 'In 2023, a lawyer in New York handed a court a legal brief that cited a number of earlier cases'
+  similarity of the top three: [0.7, 0.65, 0.64]
+
+How does it know if a bank is for money or beside a river?  (answered in Chapter 5)
+  by meaning       chapters [5, 4, 5]  first: 'In the first sentence, *bank* gives *river* about four times as much attention as it gives *the'
+  by shared words  chapters [5, 5, 5]  first: 'In the first sentence, *bank* gives *river* about four times as much attention as it gives *the'
+  similarity of the top three: [0.8, 0.78, 0.76]
+
+Is it worth waiting while the AI ponders for a minute?  (answered in Chapter 7)
+  by meaning       chapters [7, 7, 7]  first: '- **Worth the wait:** maths, logic puzzles, planning, tricky code, anything with several steps '
+  by shared words  chapters [7, 1, 1]  first: 'The first famous reasoning model came from OpenAI, in September 2024. The company said that on '
+  similarity of the top three: [0.76, 0.75, 0.71]
+
+Right chapter in first place: by meaning 5/6, by shared words 6/6

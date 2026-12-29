@@ -1,0 +1,55 @@
+Fridge
+   48.75%  ' note'
+   10.28%  ' mysterious'
+    8.29%  ' letter'
+    7.15%  ' small'
+    2.96%  ' peculiar'
+    2.74%  ' tiny'
+    1.71%  ' post'
+    1.40%  ' little'
+    1.38%  ' folded'
+    1.32%  ' piece'
+    1.23%  ' magical'
+    1.22%  ' handwritten'
+
+Once upon a
+  100.00%  ' time'
+    0.00%  ' timeless'
+    0.00%  '时间'
+
+Paris
+   99.99%  ' Paris'
+    0.01%  '巴黎'
+    0.00%  'Paris'
+
+Strawberry: how the answer starts
+   99.55%  'There'
+    0.45%  'The'
+    0.00%  'In'
+
+Strawberry: "There are ..."
+   99.98%  ' no'
+    0.02%  ' '
+    0.00%  ' zero'
+    0.00%  ' two'
+
+Strawberry: "The word ... contains ..."
+   60.25%  ' two'
+   39.62%  ' '
+    0.05%  ' no'
+    0.05%  ' one'
+    0.02%  ' **'
+    0.00%  ' zero'
+    0.00%  ' only'
+    0.00%  ' twice'
+    0.00%  ' three'
+    0.00%  ' the'
+    0.00%  ' both'
+    0.00%  'two'
+
+  ... and after the space
+   99.92%  '2'
+    0.06%  '1'
+    0.02%  '3'
+    0.00%  '0'
+

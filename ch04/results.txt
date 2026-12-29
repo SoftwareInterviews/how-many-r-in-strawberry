@@ -1,0 +1,46 @@
+Table: (128256, 2048) | strawberry is token 73700 | [ 0.015  0.01  -0.038  0.015  0.01 ]
+
+Closeness
+  strawberry: {'raspberry': 0.48, 'berry': 0.44, 'peach': 0.39, 'tomato': 0.37, 'straw': 0.35, 'cherry': 0.32, 'fruit': 0.23, 'cream': 0.15, 'invoice': 0.11, 'red': 0.08}
+  dog: {'dogs': 0.75, 'canine': 0.58, 'puppy': 0.48, 'cat': 0.34}
+  hot: {'cold': 0.32, 'warm': 0.32}
+  dog and its Chinese equivalent: 0.44
+  two random words: 0.1
+
+Arithmetic with meanings
+  king - man + woman: [(' king', 0.67), (' queen', 0.56), ('King', 0.52), (' KING', 0.52)]
+  Paris - France + Italy: [(' Paris', 0.61), (' Italy', 0.58), ('Paris', 0.53), ('Italy', 0.48)]
+  plural steps agree: 0.23 | gender steps agree: 0.24 | chance is about 0
+
+Can a word's letters be read from its vector?
+  23,218 words. Has an R: 93% | right about strawberry: True
+  One R or more: 76%
+  One R or more, 8 to 10 letters: 69%
+  Shuffled answers, as a control: 49%
+
+Positions for the map (two principal components)
+  share of the differences kept: 19%
+  strawberry  -0.527  0.015
+  raspberry   -0.469  0.001
+  cherry      -0.352 -0.023
+  peach       -0.463 -0.032
+  banana      -0.286  0.015
+  apple       -0.372  0.036
+  lemon       -0.367 -0.020
+  grape       -0.319  0.090
+  dog          0.379  0.451
+  cat          0.315  0.327
+  horse        0.212  0.376
+  wolf         0.121  0.225
+  puppy        0.176  0.332
+  rabbit       0.061  0.322
+  cow          0.180  0.296
+  sheep        0.128  0.329
+  invoice      0.157 -0.424
+  contract     0.217 -0.288
+  receipt      0.181 -0.334
+  payment      0.202 -0.380
+  budget       0.218 -0.317
+  salary       0.138 -0.363
+  tax          0.294 -0.278
+  audit        0.177 -0.356

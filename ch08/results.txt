@@ -1,0 +1,17 @@
+qwen2.5-14b-instruct
+  digits   right   average confidence
+  1 x 1   15/15   100%
+  2 x 2   14/15   97%
+  3 x 3    1/15   38%
+  4 x 4    0/15   10%
+
+Wrong, but sure:
+  210 x 897 = 188,370. It said 187,380, 99% sure
+  277 x 475 = 131,575. It said 131,450, 94% sure
+  479 x 601 = 287,879. It said 287,979, 74% sure
+  267 x 633 = 169,011. It said 168,591, 69% sure
+  4718 x 1201 = 5,666,318. It said 5,664,718, 64% sure
+
+Asked about a book that doesn't exist:
+  You: In two sentences, what is the plot of the 1987 novel "The Clockmaker's Third Umbrella" by Helena Voss-Tarrant?
+  AI:  "The Clockmaker's Third Umbrella," a fantasy novel by Helena Voss-Tarrant, follows the adventures of young Tom who inherits an unusual umbrella from his grandfather, a clockmaker. This magical umbrella leads him on a quest to save the world of clocks and time itself from being destroyed by an evil force.

@@ -1,0 +1,10 @@
+Too big
+  100.00%  ' trophy'
+    0.00%  'tro'
+    0.00%  ' Trophy'
+
+Too small
+  100.00%  ' suitcase'
+    0.00%  ' suit'
+    0.00%  ' **'
+

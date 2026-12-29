@@ -1,0 +1,48 @@
+qwen2.5-14b-instruct, 20 tries each at temperature 1
+
+capital R, as in the book: garbled request 7, overruled the tool 13
+    garbled request: คณะกรรม{ "name": "count_letter", "arguments": {"word": "strawberry", "letter": "R"} }คณะกรรม
+    garbled request: คณะกรรม{ "name": "count_letter", "arguments": { "word": "strawberry", "letter": "R" } }คณะกรรม
+    garbled request: คณะกรรม { "name": "count_letter", "arguments": {"word": "strawberry", "letter": "R"} } คณะกรรม
+    overruled the tool: There are 0 R's in the word "strawberry". It seems like there was an error, let me double-check that for you. Actually, upon closer inspection, the le
+    overruled the tool: There are 0 R's in the word "strawberry". It seems there was an error in the response since "strawberry" does not contain any 'R'. Let me confirm this
+    overruled the tool: There are 0 R's in the word "strawberry". It seems like there might have been a misunderstanding or an error because the correct count of 'R' should b
+
+capital R, trust the tool: garbled request 2, overruled the tool 18
+    garbled request: คณะกรรม{ "name": "count_letter", "arguments": {"word": "strawberry", "letter": "R"} } คณะกรรม
+    garbled request: คณะกรรม{ "name": "count_letter", "arguments": {"word": "strawberry", "letter": "R"} }คณะกรรม
+    overruled the tool: The number of R's in the word "strawberry" is 0, as the tool response indicates there are no R's present. The direct output was interpreted numericall
+    overruled the tool: The number of R's in the word "strawberry" is 0. It seems there was a misunderstanding, as the correct count returned by the tool is actually 0 since 
+    overruled the tool: There are 0 R's in the word "strawberry". It appears that there might have been a misunderstanding or error, as the correct count is actually 0 since 
+
+small r: garbled request 7, passed on 3 13
+    garbled request: คณะกรรม { "name": "count_letter", "arguments": {"word": "strawberry", "letter": "r"} } คณะกรรม
+    garbled request: คณะกรรม { "name": "count_letter", "arguments": {"word": "strawberry", "letter": "r"} } คณะกรรม
+    garbled request: คณะกรรม { "name": "count_letter", "arguments": {"word": "strawberry", "letter": "r"} } คณะกรรม
+    passed on 3: The letter 'r' appears 3 times in the word "strawberry".
+    passed on 3: The letter 'r' appears 3 times in the word "strawberry".
+    passed on 3: The letter 'r' appears 3 times in the word "strawberry".
+
+all capitals: garbled request 3, passed on 3 17
+    garbled request: คณะกรรม { "name": "count_letter", "arguments": {"word": "STRAWBERRY", "letter": "R"} } คณะกรรม
+    garbled request: คณะกรรม{ "name": "count_letter", "arguments": {"word": "STRAWBERRY", "letter": "R"} }คณะกรรม
+    garbled request: คณะกรรมbishop{ "name": "count_letter", "arguments": {"word": "STRAWBERRY", "letter": "R"} }คณะกรรมbishop
+    passed on 3: The letter 'R' appears 3 times in the word "STRAWBERRY".
+    passed on 3: The letter 'R' appears 3 times in the word "STRAWBERRY".
+    passed on 3: The letter 'R' appears 3 times in the word "STRAWBERRY".
+
+the other wording, small r: garbled request 2, passed on 3 18
+    garbled request: คณะกรรม {"name": "count_letter", "arguments": {"word": "strawberry", "letter": "r"}} -------------</controller> I receive the result from the function
+    garbled request: คณะกรรม {"name": "count_letter", "arguments": {"word": "strawberry", "letter": "r"}} -------------</คณะกรรม> 2คณะกรรม -------------</คณะกรรม>
+    passed on 3: 3
+    passed on 3: 3
+    passed on 3: 3
+
+the other wording, capital R: garbled request 1, overruled the tool 16, passed on 3 3
+    garbled request: 范冰 {"name": "count_letter", "arguments": {"word": "strawberry", "letter": "R"}} </tool_call> 2 ичество
+    overruled the tool: 1
+    overruled the tool: 1
+    overruled the tool: 1
+    passed on 3: 3
+    passed on 3: 3
+    passed on 3: 3

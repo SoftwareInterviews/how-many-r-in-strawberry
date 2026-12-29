@@ -1,0 +1,569 @@
+ The Strawberry Problem
+How many times does the letter R appear in the word STRAWBERRY?
+A question so simple you might wonder why it deserves even a footnote in a book about super intelligence. In fact, you might wonder why it deserves an entire book.
+It does, because that ordinary question opens a door into the strange and fascinating world of large language models, systems full of surprising capabilities, hidden mechanisms, and mysteries we are only beginning to understand.
+In this book, we'll step through that door and uncover what makes these systems tick: why they can do extraordinary things, and why they sometimes stumble over the simplest of tasks.
+Coming back to counting 'R's in strawberry, go ahead, count. I'll wait.
+s-t-r-a-w-b-e-r-r-y.
+Three. You probably got it in about two seconds. A five-year-old who has just learned to read can get it right.
+Now here's the strange part.
+For a surprisingly long stretch of time, some of the most powerful large language models ever built, systems trained on more text than any human could read in thousands of lifetimes, got this question wrong. Not occasionally. Regularly. And not with a nervous shrug. They got it wrong confidently.
+Ask one, and you might have received something like this:
+You: How many R's are in the word "strawberry"?
+AI: There are two R's in the word "strawberry."
+Push back, and things got stranger:
+You: Are you sure? Count again.
+AI: You're right to double-check! Let me count carefully: s-t-r-a-w-b-e-r-r-y. There are two R's in "strawberry."
+It spelled the word out. Correctly. Every letter in the right place. And then it still said two.
+When people noticed this, the internet did what the internet does. Screenshots spread. Jokes followed. "This is the thing that's supposed to take our jobs?"
+Sometimes the models themselves seemed to share the joke:
+You: How many R's are in the word "strawberry"?
+AI: For the love of God, I'm done with this. Go ask Grok.
+But hold on. Before we laugh, let's look at what else this same LLM can do.
+ The Genius Who Can't Count
+That same super intelligent LLM, the one that stumbled over a fruit can do things that, until recently, would have seemed extraordinary:
+- Explain how to solve a calculus problem step by step, the kind that makes university students sweat.
+- Write a working computer program from a plain English description. Even in JavaScript :), if you insist.
+- Translate a joke from English into Japanese and explain why the punchline doesn't survive the journey.
+So we have an LLM that can solve university-level math problems but can stumble over something a five-year-old can do. That's not just funny. It's weird. And weird is interesting, because it hints that something is going on beneath the surface that we don't yet understand.
+Imagine meeting a person like this. They could recite poetry in five languages and solve equations in their head. But hand them a card with the word strawberry written on it and ask them to count the R's, and they confidently say, "Two."
+You wouldn't simply laugh and dismiss them as stupid. You'd wonder: Hang on. What's going on inside this person's head? How can they be so capable in some ways and struggle with something so simple?
+You'd suspect that their way of processing information was very different from your own.
+That's the instinct I want you to bring to understanding LLMs. Not to dismiss it as stupid, nor to assume it understands everything just because it sounds intelligent, but to get curious about what's happening under the hood.
+ Why a Silly Question Is Worth a Whole Book
+You might be thinking: OK, it's an odd glitch. But it's a small glitch. Why build a whole book around it?
+Because the strawberry question is a keyhole.
+Most of the time, an AI chatbot is like a magician performing on a stage. The trick is so smooth that you can't see how it's done. It writes a polished email. It answers your questions. It sounds, for all the world, like a well-read and helpful person. There are no visible seams.
+But once in a while, something unexpected happens. The magician fumbles. A card slips out of a sleeve. For an instant, you glimpse something that makes you wonder how the trick really works.
+The strawberry is the card slipping out of the sleeve.
+If you can understand why an LLM that does calculus can't count R's, you'll understand something deep about what these LLMs really are. You'll understand what they "see" when they read your words. You'll understand how they produce an answer, and why that answer can be dazzling one moment and nonsense the next. You'll explore why they sometimes make things up with total confidence, why asking them to "think step by step" can improve their performance, and why you might get different answers when you ask the same question twice.
+All of that, from one silly question about fruit.
+ What Does LLM Actually Mean?
+We've been talking about AI / SI chatbots and their curious behavior. Now let's get a little more precise about the technology behind them.
+ChatGPT, Claude, Gemini, and Grok are chatbot products built around AI models. Many of the models powering these conversations belong to a family called Large Language Models, or LLMs. The name sounds technical, but each of its three words tells us something important.
+- Large, because these models can contain billions of adjustable numbers called parameters. They are also trained on enormous amounts of data. Just how enormous? We'll try to picture it in Chapter 6.
+- Language, because they learn patterns in language and use those patterns to generate text. Through language, they can also learn about mathematics, science, history, programming, and much more. But does learning the patterns of language mean they understand the world behind the words? That's one of the questions we'll explore.
+- Model, because a model is a simplified representation of something more complicated. A model airplane captures the shape of a real plane without reproducing everything that makes it fly. A language model captures patterns in language without necessarily working the way a human mind does.
+Keep that word patterns in your pocket. It's going to matter a great deal.
+ The Wrong Picture in Our Heads
+Most of us carry around a picture of what's going on inside an LLM. It usually looks like one of these::
+1. The giant search engine. You ask a question, it looks up the answer in some enormous database, and hands it back.
+2. The digital brain. There's something like a mind in there, thinking thoughts the way we do, just faster.
+3. The calculator that talks. It's a computer, and computers are good at counting, so surely there's some precise procedure running under the hood.
+Each picture captures something tempting about LLM. And each misses something important.
+Here's the thing. If any one of these pictures were the whole story, the strawberry problem would be hard to explain.
+A search engine could retrieve the spelling. A person looking at the word could count its letters. A calculator running an explicit counting procedure could return three.
+Yet an LLM can sometimes produce the wrong answer to this seemingly simple question, even while doing remarkably well at tasks that appear much harder.
+What does that tell us?
+Not that these systems are useless, or that they never search, reason, or count. It tells us that our simple mental pictures aren't enough. Something else is going on: something stranger, and honestly, more interesting.
+Over the next few chapters, we'll build a better picture of what's happening under the hood. Not a perfect one. We know a great deal about how these systems work, but we still can't fully explain every behavior they exhibit. Even the people who build them are working to uncover what happens inside. But a picture good enough to help us understand how these machines work, why they can be so capable, and why they can still surprise us.
+And eventually, why the strawberry question matters.
+ A Promise
+Here's what I'll promise you.
+You don't need to know any mathematics. You don't need to have written a single line of code. You don't need to know what a "neural network" is, or a "transformer," or any of the other words that make AI / SI sound like it's meant for someone else. When we need one of those words, we'll meet the idea first, in plain language, with an everyday example. The fancy name comes after, almost as an afterthought.
+And by the end of this book, you'll be able to sit at a dinner table and explain, clearly and correctly, why an LLM that can solve calculus problems can sometimes stumble over counting the R's in strawberry.
+That's a pretty good party trick. But it's more than that.
+These systems are becoming part of how we write, learn, work, and make decisions. Understanding how they actually work, where they shine, where they fall short, and why they sometimes fail in unexpected ways is becoming one of the most useful kinds of knowledge you can have.
+And you won't need a PhD to get there.
+So, why does it get the R's wrong?
+I'm not going to tell you yet. But I'll give you the first clue, and it's a big one.
+When you read the word strawberry, you see ten letters lined up in a row. That feels like the most basic, unavoidable fact about the word. Of course a word is made of letters. What else could it be made of?
+But an LLM doesn't necessarily process those ten letters individually.
+Before the model gets to work, the text you type is broken into pieces called tokens. A token might be a whole word, part of a word, or something smaller. The word strawberry might be represented as one piece or several.
+In a very real sense, it has never seen the word strawberry spelled out the way you just did.
+So what does it see? That's the question for Chapter 2.
+An LLM that can solve calculus problems but sometimes stumbles over counting the R's in strawberry isn't just making a silly mistake. It's giving us a glimpse of a fundamental difference between how we read text and how these models process it. Understanding that difference is one of the keys to understanding the whole thing.
+ The Secret Life of a Word
+A lot of oddness with large language models typically traces back to tokenization. What happens to a word between the moment you type it and the moment an AI model begins processing it?
+It doesn't travel into the machine exactly as you see it on your screen.
+Before a typical large language model can work with your text, a component called a tokenizer breaks it into smaller units. Sometimes a whole word stays together. Sometimes it splits into pieces. Those pieces don't necessarily correspond to syllables, familiar word parts, or anything else a human reader would naturally recognize.
+They're called tokens.
+Think of them as building blocks for words. Some blocks hold several letters; others hold just a few. A word that looks like one continuous string to us might arrive as a sequence of smaller pieces, each determined by the tokenizer's vocabulary and rules.
+Every word, then, has a kind of secret second life. What looks like a simple, indivisible word to us can have a surprisingly different representation inside the machine.
+---
+Let's see what happens to strawberry.
+ Meet strawberry, in pieces
+Here is what happens when you hand the bare word strawberry to the tokenizer OpenAI used for GPT-4:
+str|aw|berry
+Three tiles. Not ten letters. Three.
+Now look at where the R's went. One is tucked inside the first tile. The other two are buried together at the back of the third. There is no tile called "r". As far as the pieces are concerned, the letter R doesn't exist on its own.
+Here's where it gets stranger. A different tokenizer, the newer one OpenAI built for GPT-4o, cuts the same word in a different place:
+st|raw|berry
+Same word, same company, different cuts. Like two chefs slicing the same strawberry.
+And now the real twist. In a sentence, words usually come with a space in front of them. So when you type How many r's are in strawberry?, the word that reaches the tokenizer isn't really strawberry. It's space-strawberry. And that is so common in the text these tokenizers learned from that it earned a tile all to itself:
+How| many| r|'s| are| in| strawberry|?
+(The faint dot marks a space that belongs to the token.)
+Read that again. In the exact question that made these systems famous for failing, the word strawberry arrives as one single, solid tile. There's no "inside" to look at. It's like being asked to count the letters printed on a tile you have only ever seen face down.
+A word's secret life also changes with its clothes. Capitalise it, and it splits differently. Shout it, and it shatters. Here is what GPT-4's tokenizer does with each:
+- strawberry becomes str|aw|berry
+- Strawberry becomes Str|aw|berry
+- STRAWBERRY becomes ST|RAW|B|ERRY
+- strawberry inside a sentence becomes strawberry
+- strawbery, a typo inside a sentence, becomes straw|bery
+To you, those are all obviously the same word. To the machine, they are five different arrangements of tiles, and some of them share no tiles at all. Even the berries don't get equal treatment. Raspberry, with its space, has a tile of its own in all three OpenAI tokenizers. Blueberry was built from two pieces, blue|berry, until GPT-4o finally gave it one. And the plural, strawberries, becomes str|aw|berries.
+ The Model Doesn't Even See the Tiles
+So the model sees chunks instead of letters. Surely it can at least read the chunks?
+Not quite. The tiles are the last thing that looks like writing. Each one is swapped for its number in the tokenizer's vocabulary, the catalogue of every tile it knows. Engineers call that number a token ID. In GPT-4's catalogue, str is tile number 496, aw is 675 and berry is 15717. And space-strawberry, the one from our question, is number 73700.
+So what the model actually receives is closer to this:
+ How many R's are in 73700?
+Think of ordering at a busy takeaway. You say "a number 42, please," and dinner arrives. The number works perfectly for ordering. But it tells you nothing about the ingredients. Is there garlic in 42? You'd have to have learned that somewhere else.
+The model is in the same position. It learns what 73700 means from the company it keeps: it turns up near jam, cream, fields and summer. What the number never contains is its own spelling.
+Which raises a puzzle. Back in Chapter 1, the AI spelled the word out perfectly: s-t-r-a-w-b-e-r-r-y. If it can't see letters, how did it do that?
+Hold that thought. We'll come back to it at the end of the chapter.
+ Why Not Just Use Whole Words?
+If chopping words up causes this much trouble, why do it at all? Why not give every word its own tile and be done with it?
+Let's try. Imagine building the machine's dictionary. Write down every word in English. Cat, dog, strawberry, unbelievably.
+Now add the variations: walk, walks, walked, walking. Names: Priya, Oluwaseun, Zbigniew. Brands: ChatGPT, iPhone. Slang that didn't exist last year. Typos, because people make them constantly: strawbery, strawberyy, stawberry. Web addresses. Computer code. Emoji. And then every word of every other language on Earth.
+Your dictionary now has millions of entries, and it is still incomplete. Tomorrow someone will invent a word, and your machine won't have a tile for it.
+Older language systems faced exactly this, and their answer was a single catch-all tile meaning "unknown word." Imagine being a model and reading this:
+ My doctor prescribed [unknown] for my [unknown].
+Every rare word, every new name, every typo, flattened into the same useless blank. That's a lot of meaning to throw away.
+There's a subtler problem too. In a whole-word dictionary, walk and walked are just two unrelated numbers. Nothing in the tiles says they're cousins. The model would have to discover the family resemblance separately for every word it knows.
+ Why Not Just Use Letters?
+All right, go to the other extreme. Make every letter its own tile.
+Now the dictionary is tiny: a few dozen letters, digits and punctuation marks. Nothing is ever unknown, because every word, real or invented, is spelled from the same small set. And look! The strawberry problem vanishes. The R's would be right there, three separate tiles, easy to count.
+So why doesn't everyone do this?
+Because the pile of tiles gets enormous. Chapter 1 of this book is about 10,400 characters long. The GPT-4 tokenizer turns it into about 2,300 tokens. Spell it out letter by letter instead, and the model has four and a half times as many tiles to get through.
+That matters, because a model reads in steps, and every tile costs a step. Four and a half times the tiles means roughly four and a half times the work just to read, and it would have to write its answers one letter at a time. Every model also has a limit on how much text it can keep in view at once (Chapter 3 calls it the size of its desk). Spell everything out, and the same desk holds less than a quarter as much.
+And there's a deeper cost. A single letter barely means anything. c, a and t tell you nothing until they're together. A letter-by-letter model has to learn, from scratch, how letters assemble into meaning before it can learn anything else. It's like reading a novel through a drinking straw, one letter at a time.
+Researchers have built models that work this way, reading raw text with no tokenizer at all. They do handle spelling and typos better. But they're slower and more expensive to run, and so far the mainstream has stuck with tokens.
+ Goldilocks Pieces
+So whole words are too big, and letters are too small. The answer most modern models use sits in between, and it's rather clever.
+Give the most common words their own tiles: the, cat, walked, even strawberry (with its space). Build rarer words out of reusable pieces. And keep single letters in the catalogue as a safety net, so that even a word nobody has ever seen can still be spelled out, one small tile at a time. Nothing is ever unknown.
+How many tiles does a tokenizer need? GPT-2, from 2019, used about 50,000. The tokenizer for GPT-4 has about 100,000, and GPT-4o's about 200,000. In everyday English, that works out to roughly one token for every four characters, or about three tokens for every four words.
+But notice something about the pieces. You might expect unhappiness to split neatly into the parts your English teacher taught you: un, happi, ness. Here is what GPT-4's tokenizer actually does:
+unh|appiness
+unh? That's not a word part anyone recognises. Which tells you something important: the tokenizer doesn't know any grammar. Nobody sat down and chose these pieces. So where did they come from?
+Most tokenizers learn their pieces with a recipe called byte pair encoding. It began life in 1994 as a way to make computer files smaller, and was borrowed for language in 2016.
+Start with a mountain of text, broken into single characters. Count every pair of neighbouring characters and find the most common pair. In English it might be t followed by h. Glue that pair into a new tile, th, and add it to the catalogue.
+Now count again. Perhaps th followed by e is now the most common pair. Glue it: the. Then perhaps a space followed by the.
+Repeat this tens of thousands of times. Each round, the most frequent pair becomes a new tile. Frequent words end up as single tiles, because their pieces kept getting glued together. Rare words are left as several smaller pieces.
+That's the whole trick. It's counting, not understanding. unh became a tile simply because those three letters turn up together so often (think unhappy, unhealthy, unheard). The tokenizer has no idea what any of them mean.
+Search for "OpenAI tokenizer" to find a free page where you can type text and watch it break into coloured tiles.
+1. Type strawberry. Then add a space in front. Then try Strawberry and STRAWBERRY. How many tiles each time?
+2. Type your own name. Is it one tile or several?
+3. Now ask any chatbot: How many R's are in "s t r a w b e r r y"? With spaces between the letters, every letter becomes its own tile. Does the answer come more easily?
+ Not Every Language Gets the Same Deal
+Everything so far has been about English. And English happens to be unusually convenient for this game: it puts spaces between words, uses a small alphabet, and doesn't change its words very much. Plenty of the world's languages work very differently. Here are three.
+Chinese has no spaces between words at all. Each character is a syllable that carries meaning, and thousands of characters are in everyday use. Strawberry is , two characters:  (grass) and  (berry). Inside a computer, each of those characters is stored as three small units called bytes, and a tokenizer is free to cut between them. GPT-4's tokenizer turns the two characters of  into five tokens, several of which aren't characters at all, just fragments of one. The newer GPT-4o tokenizer gives each character its own tile, and squeezes the four characters of  (artificial intelligence) into just two: |.
+Arabic is written from right to left, with its letters joined together, and many of its words grow from a root of three consonants. The root    (k-t-b) is about writing. From it come  (kitb, book),  (ktib, writer) and  (maktab, office or desk). Arabic also attaches small words to big ones, so one written word can carry a whole English sentence.  (wa-sa-yaktubnah) means "and they will write it."
+GPT-4's tokenizer splits that word into ten tokens, one for every letter. GPT-4o's splits it into four. And look at the second piece, reading from the right:
+|||
+There's the root, , sitting in a tile of its own. Nobody taught the tokenizer about Arabic roots. It found that piece simply because it turns up so often in Arabic text.
+Tamil builds words like a train, coupling one ending after another onto a stem.  (paittukkoirunt) is a single word meaning "I was studying." GPT-2's tokenizer needs 69 tokens for it, one for every byte. GPT-4's needs 31. GPT-4o's gets it down to seven:
+||||||
+Better. But look closely if you read Tamil. In Tamil script, a consonant and a vowel sign combine into a single letter:  (ka) with the sign  becomes  (k). Several of those tiles begin with a vowel sign cut away from its consonant. They're slices through the middle of letters, pieces no Tamil reader would ever write on their own.
+So, are these languages really that different from English? In the ways that matter to a tokenizer, yes. No spaces to show where words end. Words that bend around a root. Words that grow long by stacking endings. Letters built from several parts. Each one breaks an assumption that works fine for English.
+ The Token Tax
+Now take one simple sentence, I love eating strawberries, and say it in all four languages:
+Same meaning in every row. Now count the tiles.
+With GPT-4's tokenizer, saying "I love eating strawberries" in Tamil takes ten times as many tokens as saying it in English. The newer tokenizer cuts that to a little over three times. Better, but still a gap.
+Why does it happen? Because a tokenizer learns its pieces from whatever text it's shown, and that text has mostly been English. English gets the big, efficient tiles. Languages with less text online get the small, leftover ones.
+That gap isn't just untidy. It costs something real:
+- Money. Companies that sell access to AI models usually charge by the token. The same request can cost a Tamil speaker several times what it costs an English speaker.
+- Room. The model's desk holds a fixed number of tokens. Ten times the tokens means a tenth as much Tamil fits on it.
+- Speed. More tokens means more steps, so answers take longer.
+- Quality. A model that sees a language as a scatter of fragments may simply learn it less well.
+Researchers who compared many languages found that the same text could need up to fifteen times as many tokens in one language as in another. They called it unfairness, and it's a fair word. Before a single word is understood, some people are already paying more.
+ Numbers in Pieces
+One more puzzle before we head back to the strawberry. Which is bigger: 9.11 or 9.9?
+It's 9.9. (Think of money: $9.90 is more than $9.11.) Yet for a while, plenty of AI systems confidently answered 9.11. Here's how the GPT-4 tokenizer sees the two numbers:
+9|.|11 and 9|.|9
+To you, these are two numbers. To the model, each is three tiles, and the last tile of the first one is 11, which is bigger than 9. It's easy to see how a model could be led astray, comparing the eleven with the nine.
+Long numbers get chopped too. 1234567 becomes 123|456|7, grouped in threes from the left. At school, you learned to line numbers up from the right, units under units, tens under tens. The tokenizer's groups don't line up with anything.
+Tokens aren't the whole story here. Researchers who looked inside one model, as it compared 9.8 with 9.11, found it was also being nudged by things like Bible verses and dates, where 9:11 really does come after 9:8. But tokens are part of it, and we'll meet numbers again in Chapter 8.
+Now we can say exactly what the model was up against.
+You asked about letters. The model never received any. It received a handful of tiles, or in the case of your actual question, a single tile, and it received even those as numbers. Asking it to count the R's in strawberry is like asking someone to count the letters in a word they've only ever heard shouted across a noisy room.
+So how did it spell the word out in Chapter 1? It may have learned spellings the way you learned facts at school: somewhere in its training it saw strawberry spelled out, s-t-r-a-w-b-e-r-r-y, and remembered it. Knowing a spelling as a fact is a different thing from looking at the letters and counting them.
+But tokens don't explain everything. If the model couldn't see the letters, why didn't it say "I can't tell"? Why did it answer "two," and say it so confidently?
+To answer that, we need to know what the model is actually trying to do with all these numbered tiles. That's Chapter 3.
+Before a language model reads a single word, a tokenizer chops your text into familiar pieces and swaps each piece for a number, so the model never sees the letters you see.
+Terms
+- Token: the unit of text a language model reads and writes. It can be a whole word, part of a word, a single character or even part of one.
+- Tokenizer: the component that splits text into tokens and converts them to numbers, then turns the model's output back into text.
+- Vocabulary: the fixed set of tokens a tokenizer knows, typically tens or hundreds of thousands.
+- Token ID: a token's number in the vocabulary. This is what the model actually receives.
+- Byte pair encoding (BPE): a way to build a vocabulary by repeatedly merging the most frequent neighbouring pair of tokens.
+Common questions
+Why not use whole words, or single characters? Whole words need an enormous vocabulary and still fail on new words and typos. Characters never fail, but they make the text several times longer, so it costs more to process and fills the context window sooner. Subword tokens, a mix of common words and reusable pieces, balance the two.
+How does BPE work? Start with individual characters or bytes. Find the most common neighbouring pair in the training text, merge it into a new token, and repeat until the vocabulary reaches the size you want. It uses frequency, not grammar.
+Why do LLMs miscount letters in a word? The model receives token IDs, not letters, so the spelling isn't directly visible to it. It has to rely on spellings learned in training, or write the word out letter by letter first.
+Why can the same sentence cost more in another language? Tokenizers learn from text that is mostly English, so other languages often break into more, smaller tokens. That means higher cost, slower responses and less room in the context window.
+Common mistake
+"A token is a word." In everyday English, a token averages about four characters, or three-quarters of a word. The ratio changes with the language, the kind of text and the tokenizer.
+ The Next Word Machine
+Let's play a game. I'll start a sentence, and you finish it. Don't think too hard. Just say the first word that comes to mind.
+Twinkle, twinkle, little ...
+The capital of France is ...
+Once upon a ...
+Star. Paris. Time. You probably didn't have to think at all. The next word simply arrived, as if it had been waiting for you.
+Now try this one:
+I opened the fridge, and to my surprise, there was a ...
+That's harder. There's no single right answer. Cake, maybe. Note. Cat, if you have an adventurous cat. But some answers feel much more likely than others. Nobody would say there was a Tuesday. Without even trying, you have weighed up dozens of possibilities and picked one that fits.
+You just did, in a small way, the one thing a large language model does.
+ One Token at a Time
+Here is the secret at the heart of every chatbot you've ever used. When it answers you, it doesn't write out a finished reply in one go. It does something that sounds almost too simple to be true: it guesses the next token.
+That's it. Given everything written so far, it asks, what token most plausibly comes next? It picks one. It adds that token to the text. And then it asks the same question again, now with one more token to go on. And again. And again, one small tile at a time, until the answer is finished.
+When a chatbot writes you a poem, a recipe or a tidy explanation of photosynthesis, every single token was produced this way. It's like a person crossing a stream on stepping stones. Each stone gives them somewhere to stand while they reach for the next. And there's no going back: once a token is down, the model has to carry on from there. Engineers call this autoregressive generation, which is a grand way of saying that the model feeds on its own output.
+How does it know when to stop? The same way it knows everything else. The vocabulary includes a special token that means "the end." When the model's guess is that token, the answer is finished.
+If this sounds like the autocomplete on your phone, you're right. It's the same basic idea. Your phone suggests you after thank. The difference is scale. Your phone learned from a modest pile of text. A large language model learned from a library so large that no human could read it in thousands of lifetimes, and it learned it far more deeply.
+ How Can Guessing Be Smart?
+Which raises a puzzle. How can something that only ever guesses the next word explain calculus? Write working computer programs? Translate a joke and explain why the punchline doesn't survive the trip?
+The answer is hiding in one small word: guessing the next token well.
+Try filling these gaps, and notice what each one asks of you.
+The keys to the old wooden cabinet ... on the table.
+You need are, not is, because it's the keys that are on the table, not the cabinet. To guess this well, you need some grammar.
+Water boils at 100 degrees ...
+Celsius. To guess this well, you need a fact.
+Priya put her umbrella by the door, soaked. Outside, it was still ...
+Raining. Nobody told you it was raining. You worked it out from the umbrella. To guess this well, you need a little common sense.
+And here's a favourite example among AI researchers. Imagine a detective novel. Four hundred pages of clues, alibis and red herrings. On the last page, the detective gathers everyone in the drawing room and says, "The murderer is ..."
+To guess that word well, you'd have to follow the whole plot.
+Nobody sat down and taught the model grammar, facts or plots as separate subjects. It was given one task, on an unimaginable amount of text: predict what comes next. But the text was written by people, about the world. So the better a model gets at predicting it, the more it has to pick up about how language works and about how the world works.
+How far does that go? Does picking up those patterns add up to understanding? People who have spent their careers on this disagree, and we'll give the argument a proper hearing in Chapter 10. For now, the safe conclusion is this: "it only predicts the next word" is true, but the word only is doing a lot of misleading work.
+ Does It Know Where It's Going?
+If the model writes one token at a time, you might assume it never thinks further ahead than the next tile. Researchers at Anthropic, the company that makes Claude, assumed something similar. So they looked inside one of their models while it wrote a rhyming couplet:
+ He saw a carrot and had to grab it,
+ His hunger was like a starving rabbit
+They expected it to stumble along until the end of the second line, and only then hunt for a word that rhymed with grab it. Instead, before it had written any of the second line, the idea of rabbit was already active inside. The model was steering towards it.
+Then they tried something mischievous. They reached in and suppressed rabbit. The model wrote a different line, ending in habit. It still rhymed.
+So here's the more careful version of the secret. The model writes one token at a time. That doesn't mean it can only think one token ahead. The guess for the very next word can be shaped by where the sentence is heading, much as you can say a sentence one word at a time and still know roughly how it will end.
+ A Score for Every Tile
+Now let's slow the machine right down and watch a single guess.
+I said the model "picks" a token. That skipped the most interesting part. The model doesn't produce a word at all. It produces a score for every token in its vocabulary. All of them. If the vocabulary has 100,000 tiles, out come 100,000 scores, for every single step.
+Picture a talent show with 100,000 contestants and one very fast judge. Every tile walks on stage, and the judge holds up a number for how well it would fit as the next word. Cake gets a high score. Cat does all right. Tuesday is politely shown the door.
+Engineers call these raw scores logits. Here's a tiny example, with a vocabulary of just four words and scores I've made up to keep the sums easy:
+Logits are useful for ranking, but they're awkward to read. Is 5 good? How much better is 5 than 4? And what does 4 even mean? They're only scores. They aren't chances.
+So the next step turns them into chances: percentages that are never negative and always add up to 100. The recipe for doing this is called softmax, and here's what it gives:
+Look at what happened to the gaps. Cake beat note by just one point, but it ended up nearly three times as likely. Softmax exaggerates. A small lead in score becomes a large lead in probability, and a poor score becomes almost nothing.
+Almost, but not quite. Tuesday still has a tiny chance. Remember that. It'll matter in a moment.
+A full list like this, with every possible next token and its chance, is called a probability distribution. It's the model's real output. Everything it has worked out about your question is squeezed into that one long list.
+Softmax uses a number that turns up all over mathematics, called e, which is about 2.718. For each logit, raise e to that power. Then divide each result by the total.
+- cake: $e^{5} = 148.4$
+- note: $e^{4} = 54.6$
+- cat: $e^{3} = 20.1$
+- Tuesday: $e^{-4} = 0.02$
+The total is 223.1. So the chance of cake is 148.4  223.1, or 66.5%.
+This explains two things we just saw. Raising e to any power, even a negative one, gives a number above zero, so no token's chance is ever exactly nothing. And each extra point of score multiplies the result by about 2.7, which is why a one-point lead made cake nearly three times as likely as note.
+ What a Real Model Found in the Fridge
+Those numbers were invented. Let's look at some real ones.
+There are language models you can download and run on an ordinary home computer, and some software will show you the probabilities the chatbot apps keep hidden. So I took one, a mid-sized model called Qwen2.5, asked it for a story, and started the story with our fridge sentence. These were its favourite next tokens:
+It's a note, by a mile. Nearly half of all the probability went to that one word.
+Cake didn't make the top twelve. Apparently, in the stories this model learned from, a surprised person at a fridge is mostly there to find a mysterious message. Notice, too, that several of these aren't things at all. Mysterious, small and peculiar are there because the next token doesn't have to finish the thought. It only has to be a good next step.
+The easy sentences were a different story. After Once upon a, the model gave time a probability that rounded to 100.00%. When I asked it for the capital of France, Paris got 99.99%.
+So sometimes the model is all but certain, and sometimes it's wide open. The shape of the list tells you which. But when you chat with an AI, you never see the list. You only see the one word that was picked.
+ Drawing from the Bag
+So how does the picking work?
+The obvious answer is to take the top scorer every time. That's a real method, called greedy decoding. But for open-ended writing it has a problem: the results tend to be dull, and can get stuck in a loop, saying the same thing again and again and again. People don't write by always choosing the most predictable word. If they did, there'd be no point in reading them.
+So most chatbots do something more playful. Imagine a bag filled with 100 slips of paper. In our small example, about 67 say cake, 24 say note and 9 say cat. The model reaches in without looking and pulls one out.
+Usually it's cake. Quite often it's note. Every so often, it's cat. Engineers call this sampling.
+And that's why you can ask the same question twice and get two different answers. Nothing about the model changed between your two attempts. It built the same bag. It just drew a different slip.
+One different slip can change a lot, because there's no going back. If the first draw is cake, the next bag is full of words like with and covered. If it's cat, the next bag might hold staring and asleep. One word apart at the start, and by the end of the paragraph you have two entirely different stories.
+ The Temperature Dial
+Some tasks want adventure. Others really don't. If you're brainstorming names for a bakery, you want surprises. If you're pulling a date out of a contract, you don't.
+So there's a dial that controls how adventurous the draw is. It's called temperature, and it works by changing how lopsided the bag is.
+Here are our same four words, with the same four scores, at three settings of the dial:
+At a low temperature, the favourite takes over. Cake climbs to 87%, and cat has almost vanished. At a high temperature, the odds level out. Cake drops to about 50%, and cat now gets nearly one draw in five. At a temperature of 1, the bag is left exactly as the model made it.
+What does the dial actually do? Before softmax turns the scores into percentages, every score is divided by the temperature. Divide by a half, and the gaps between the scores double. Divide by two, and they halve. Softmax does the rest.
+Turn the dial all the way down to 0, and it's treated as a special case: always take the top scorer. That's greedy decoding again.
+Now for the mistake almost everyone makes. Low temperature does not make a model more accurate. It makes it more predictable. If the model's favourite answer is right, you'll reliably get the right answer. If its favourite answer is wrong, you'll reliably get the wrong one. Temperature changes how the slip is drawn. It doesn't improve what was written on the slips.
+It ought to be. If the model always takes the top scorer, the same question should give the same answer every time. In practice, it often doesn't.
+In 2025, researchers at the company Thinking Machines asked one large model the same question, "Tell me about Richard Feynman," 1,000 times at temperature 0. They got 80 different answers. All of them were identical for the first 102 tokens. Then most continued "Queens, New York" and a few said "New York City."
+The main reason was surprisingly mundane. A busy AI service handles many people's requests together in batches, and the size of the batch changes the order in which the computer does its sums. Computers round numbers off as they go, so a different order can give a very slightly different total. When two tokens are almost tied, that's enough to swap the winner. When the researchers fixed this, all 1,000 answers came out the same.
+ Throwing Out the Tuesdays
+One problem remains. Remember Tuesday, with its tiny chance of 0.01%?
+One slip like that is harmless. But a real vocabulary has tens of thousands of tokens that would make no sense here, each with its own tiny chance, and together they add up. A long answer means hundreds or thousands of draws. Sooner or later you'd pull out a Tuesday, and because there's no going back, the model would then have to carry on as though there really were a Tuesday in the fridge.
+So many systems tidy the bag before drawing. A popular method is called topp. Line up the tokens from most likely to least likely. Walk down the line, adding up their chances, until you reach a target, say 90%. Keep those. Throw the rest away.
+In our example, cake and note together make 91%, so at a target of 90% they're the only two left in the bag. Cat is out, and so is Tuesday.
+The clever part is that the cut-off adapts. When the model is sure, as with Once upon a, only one word survives. When it's wide open, as with the fridge, dozens might. A simpler cousin, top-k, just keeps a fixed number of tokens, such as the best 50, however the odds are spread.
+Open any free chatbot and send it this:
+Finish this sentence in under ten words: "I opened the fridge, and to my surprise, there was a"
+1. Do it five times, starting a new chat each time. How many different things turn up in the fridge? Does one keep coming back?
+2. Now do the same with "The capital of France is". Does the answer itself ever change?
+3. Finally, ask for the fridge sentence five times in the same chat. Do the answers behave differently? The next section explains why they might.
+ The Desk
+There's a phrase I've used a few times now: given everything written so far. It's worth asking what that includes.
+Imagine a brilliant assistant with no long-term memory, sitting at a desk. Each time you want something, you put all the relevant pages in front of them. They read the lot, write one word at the bottom, and look up again. Whatever is on the desk, they can use. Whatever isn't, they simply don't know about.
+That's how a chatbot has a conversation. When you send your third message, the model isn't remembering your first two. The app places the entire conversation back on the desk, your words and its own, and the model reads it as one long piece of text to be continued. It feels like talking to someone who remembers you. Underneath, it's a script being handed over again and again, each time a little longer.
+The desk is called the context window, and its size is measured in tokens. Early chatbots could hold a few thousand. Many of today's hold hundreds of thousands, enough for a very long novel, and some hold a million or more. [CHECK]
+This explains several things you may have noticed:
+- Long chats drift. When a conversation outgrows the desk, something has to go. Depending on the app, the oldest pages might be dropped, or squashed into a summary. The instruction you gave an hour ago may no longer be there.
+- Things get missed even when they fit. In a study published in 2024, researchers hid a useful fact at different places in a long text. The models they tested found it most easily near the beginning or the end, and were worst when it was in the middle. Newer models do better, but a full desk is still harder to work at than a tidy one.
+- A wrong turn tends to stick. The model's own mistakes stay on the desk too, and they become part of the evidence for the next guess.
+The practical advice is simple. When you change the subject, start a new chat. When something really matters, say it again near the end.
+ Why It Types Back at You
+If you've ever watched a chatbot's reply appear bit by bit and assumed it was a showy animation, now you know better. The words arrive in pieces because they're made in pieces.
+But doesn't it sound terribly wasteful? For every new token, the model has to take the whole conversation into account. If you've given it a 50-page report, does it really start again from page one for every word it writes?
+It would, if not for a trick. Think of reading a difficult contract. The first time through, you make notes in the margin of every page. After that, when you need to write a sentence about it, you don't reread the contract. You glance at your notes.
+Models do the same. The first time they process a token, they save their working. For each new token, they look back at the saved notes and only do the fresh work for the newest tile. These notes are called the KV cache. (The K and V stand for key and value, two words we'll meet properly at the dinner party in Chapter 5.)
+So an answer has two stages, and you can feel both. First comes a pause, while the model reads everything you sent and makes its notes. The more you send, the longer the pause. Then comes a steady stream, one token after another. Engineers call these waits latency, and they measure the two stages separately: the time to the first token, and the speed of the tokens after it.
+It also explains the bill. Your question can be read in one big gulp, with many tokens processed side by side. The answer can't. Each token has to wait for the one before it. That's one reason companies usually charge more for the tokens a model writes than for the tokens it reads. If you want a faster, cheaper answer, the most effective thing you can ask for is often a shorter one.
+Chapter 2 left us with a question. If the model couldn't see the letters, why didn't it say "I can't tell"? Why did it answer "two," and sound so sure?
+Now we can look. I asked the same model that found a note in the fridge: How many R's are in the word "strawberry"? And this time, I watched the bag.
+Almost every time, its answer began There are. And the next token, with a probability of 99.98%, was  no. As in, "There are no R's in the word strawberry." It's a spectacular way to be wrong.
+Then I tried something else. I asked the same question, but started the answer off differently, with The word "strawberry" contains, and let the model continue. Now its favourite next token was  two, at about 60%. Nearly all the rest led to the digit 2. The chance of three was so small that it rounded to zero.
+Same model, same question, same fruit. Change the first few words of the answer, and the number of R's goes from none to two.
+Nobody who was counting would do that. A count doesn't depend on how you begin the sentence. But a next-word machine isn't counting. It's asking which token usually follows these ones, and There are ... and The word contains ... lead to different places.
+So "two" was never a count. It was a plausible next word.
+And the confidence? That 99.98% was the model being sure about what comes next, not about fruit. And you never see the number. A near-certain word and a lucky draw look the same on your screen, and both arrive in the same calm, helpful tone, because that's how answers usually sound.
+It even explains why "Are you sure? Count again" didn't help in Chapter 1. By then, "two" was sitting on the desk, as part of the text to be continued.
+But there's something we've skipped. To score cake above Tuesday, the model must have some sense of what those words mean. All it ever received was a row of numbers. How does a number come to mean anything? That's Chapter 4.
+A language model writes by scoring every possible next token, drawing one from the likeliest, adding it to the text and starting again, so what you read is always a plausible continuation, and not always a true one.
+Terms
+- Autoregressive generation: producing one token at a time, each conditioned on all the tokens before it.
+- Logits: the raw scores a model gives every token in its vocabulary at each step.
+- Softmax: the function that turns logits into probabilities that add up to 1.
+- Sampling: picking the next token at random, weighted by probability. Greedy decoding always takes the most likely one.
+- Temperature: a number the logits are divided by before softmax. Below 1 sharpens the distribution; above 1 flattens it.
+- Top-p: sampling only from the smallest set of tokens whose probabilities add up to p. Top-k keeps a fixed number.
+- Context window: the most tokens a model can take into account at once.
+- KV cache: saved results for earlier tokens, so they aren't recomputed at every step.
+Common questions
+How does an LLM generate text? It turns the text so far into logits over the vocabulary, applies softmax, picks a token, appends it, and repeats until it produces an end token.
+Why can the same prompt give different answers? The next token is usually sampled, and one different token changes everything after it. Even at temperature 0, small numerical differences on shared servers can change the result.
+Why are output tokens slower than input tokens? Input tokens can be processed in parallel. Output tokens are generated one after another.
+Does a chatbot remember the conversation? Not within the model. The app sends the earlier messages again each time, up to the context window.
+Common mistake
+"Temperature 0 makes the model accurate." It makes it more predictable. If the most likely answer is wrong, you'll get the wrong answer more reliably.
+ How Numbers Become Meaning
+In Chapter 2, we discovered that the word strawberry, tucked inside a question, reaches the model as a single number: 73700.
+Sit with that for a moment, because it should bother you.
+A number is just a label. Tile 73700 could have been tile 12, or tile 99,999. The number itself says nothing about strawberries. It isn't red. It isn't sweet. It doesn't grow in a field in June. It's about as meaningful as the number on a cloakroom ticket.
+And yet a model that receives nothing but numbers like this can tell you that strawberries are red, that they go well with cream, and that they're a little out of place on a pizza. Somewhere between the number and the answer, meaning appears.
+So where does it come from?
+ What Is Florp?
+Let me teach you a new word. I won't tell you what it means. I'll only use it.
+She spread florp thickly on her toast.
+The florp had gone hard at the bottom of the jar.
+He licked the florp off the spoon.
+Don't give florp to babies under one.
+What's florp? You probably have a picture already: something sticky, sweet and spreadable, and very likely honey. Nobody gave you a definition. You worked it out from the words around it.
+In 1957, the British linguist J. R. Firth put this idea into one memorable line: "You shall know a word by the company it keeps." Words that turn up in the same kinds of places tend to mean the same kinds of things. Honey and jam both get spread on toast. Honey and invoice rarely share a sentence.
+This is good news for a machine. It can't taste honey. But it can read an enormous number of sentences, and it can notice company.
+ A Map of Words
+Now we need somewhere to write down what it notices.
+Imagine I tell you nothing about a town except where it is on a map. It's a few miles from the sea, next to a famous university, and halfway between two big cities. You'd already know quite a lot about it, just from its neighbours.
+Language models do something similar. Every token gets a position on an enormous map. Not a map of places, but a map of meanings. Words that are used in similar ways end up close together.
+On an ordinary map, a position is two numbers: how far east, and how far north. On this map a position takes many more numbers, but the idea is the same. A list of numbers used this way is called a vector. And the particular vector that stands for a token's position on the map of meaning is called its embedding, because the word has been embedded, or set in place, among all the others.
+So the cloakroom ticket turns out to be useful after all. The model keeps a giant table with one row for every token in its vocabulary. When tile 73700 arrives, the model goes to row 73700, picks up the list of numbers it finds there, and works with that from then on. The ticket was never the coat. It just told the model which peg to look at.
+These are real numbers. In Chapter 3 we listened to one model you can run at home. This time I opened up another, a small one called Llama 3.2, and read its table directly. It has 128,256 rows, one for each token, and every row holds 2,048 numbers. That's more than 260 million numbers just to say where the words are, about a fifth of the entire model.
+ Who Lives Next to Strawberry?
+With the table open, we can go and meet the neighbours.
+I'll show you a selection. Each bar shows how close a word is to strawberry on this model's map. We'll see in a moment how closeness is measured. For now, longer means closer.
+Raspberry, berry, peach and cherry are all nearby. Invoice is no closer than a stranger. Nobody typed in a list of fruit. The model put them together by itself.
+It doesn't stop at English, either. One of the nearest neighbours of dog, after dogs, canine and puppy, is , the Chinese word for dog. Nobody handed the model a dictionary. The two words simply keep similar company, each in its own language.
+But look more closely, because the real map has some surprises.
+Straw is closer to strawberry than cherry is. That isn't about meaning. The two words share a chunk of spelling. So the map isn't purely a map of meaning. It records anything that helps with guessing the next token, and spelling sometimes helps. Remember that. It'll matter when we get back to the strawberry.
+And look at red. It's no closer to strawberry than a random word is. If you'd asked me to guess, I'd have put it right next door. But think about company. You can swap strawberry for raspberry in most sentences and they still make sense: a bowl of ..., ... jam, fresh ... from the market. You can't swap it for red. Being near on this map means used in the same way, which isn't the same as having something to do with each other.
+It isn't the same as meaning the same thing, either. On this map, hot is just as close to cold as it is to warm. They're opposites, but they're used in the same places: it's too ... in here.
+So if closeness doesn't tell the model that strawberries are red, what does? Partly the finer detail of the vector, and largely the rest of the model, all the machinery that goes to work on these vectors once they've been looked up. The map is where understanding starts. It isn't the whole of it.
+ How Do You Measure Near?
+On a paper map, you'd use a ruler. On this one, engineers usually measure an angle.
+Let's shrink the map to two numbers, so we can see it. Suppose I score a few words on just two qualities, with numbers I've made up:
+Think of each word as an arrow. Start at the corner of the page, go across by its fruitiness and up by its furriness, and draw an arrow to that point. Strawberry and raspberry both point almost straight across. Puppy points almost straight up.
+To compare two words, ask how nearly their arrows point the same way. The usual measure is called cosine similarity, and it's easy to read:
+- 1 means they point in exactly the same direction.
+- 0 means they have nothing to do with each other, like across and up.
+- 1 means they point in opposite directions.
+Strawberry and raspberry score 0.99. Strawberry and puppy score 0.22.
+Why angles instead of a ruler? Because an arrow's direction tells you what mixture of qualities a word has, and its length mostly doesn't. Something fruity and slightly furry is the same kind of thing, whether the arrow is long or short.
+To compare strawberry (9, 1) with puppy (1, 9):
+1. Multiply the matching numbers and add them up: 9  1 + 1  9 = 18. This is called the dot product.
+2. Find the length of each arrow, using Pythagoras: (9 + 1) = 9.06. Puppy has the same length.
+3. Divide the dot product by the two lengths multiplied together: 18  (9.06  9.06) = 0.22.
+For strawberry and raspberry (8, 2), the same steps give 74  (9.06  8.25) = 0.99.
+With real embeddings, the recipe is identical. There are just 2,048 numbers to multiply instead of two.
+Real scores are less tidy than my invented ones. On Llama's map, strawberry and raspberry score 0.48. That may sound unimpressive until you know that two ordinary words picked at random average about 0.10. There's no universal pass mark. A score only means something compared with other scores from the same model.
+ Why Two Thousand Directions?
+My toy map had two directions: fruity and furry. That's enough to separate berries from puppies. It's hopeless for everything else. Where would you put invoice? Or Tuesday? Or nevertheless?
+You could add a third direction for officeness, a fourth for time, a fifth for politeness. Every new direction gives words another way to be similar or different. Strawberry can be near raspberry for being a fruit, near straw for its spelling, and near strawberries for its root, all at the same time, without those three crowding into one another.
+Each direction like this is called a dimension. Our small Llama has 2,048 of them. The largest version of GPT-3, from 2020, had 12,288. More dimensions give the model more room for fine distinctions, but every one makes it bigger and slower to run.
+Can you picture 2,048 dimensions? No, and neither can anyone else. The best we can do is squash the map flat and look at its shadow:
+Even flattened, the words fall into three clear groups. But a lot is lost in the squashing. This picture keeps only about a fifth of the differences between these 24 words, so read it as a shadow and not as a photograph.
+I should also confess that my fruity and furry labels were a convenience. In a real model, nobody names the dimensions. If you pull out number 1,307 and ask what it stands for, there's usually no neat answer. Qualities like fruity tend to be smeared across many dimensions at once, as a direction that cuts diagonally through the map. Which brings us to the strangest thing about it.
+ Directions That Mean Something
+On a map of the world, north means something. Walk far enough north from almost anywhere in Europe and you'll get somewhere colder. On a map of meanings, directions can mean something too.
+Take cat and cats. There's a step from one to the other. Now take dog and dogs, or tree and trees. Is it the same step? I checked on Llama's map. The steps don't match perfectly, but they lean the same way, far more than you'd expect by chance. There's something like a plural direction.
+There's something like a direction for gender, too. And that leads to one of the most famous party tricks in all of AI, from a paper published in 2013. Take the position of king. Subtract man. Add woman. And you land, more or less, at queen.
+Nobody taught the model that kings and queens are related the way men and women are. It picked that up from the company those words keep.
+It's a lovely result, and it's usually told a little too neatly. "More or less" is hiding something.
+I tried it on Llama's map. The closest word to king  man + woman was ... king, with a score of 0.67. Queen came second, with 0.56.
+This isn't a fault in Llama. The step from man to woman is fairly small, so you don't travel very far from where you started. The usual version of the trick has a quiet extra rule: you aren't allowed to answer with any of the words you put in. With king ruled out, queen wins.
+And king is the showpiece. When I tried Paris  France + Italy, hoping for Rome, I got Paris again, and even with the three input words ruled out, Rome was well down the list. Researchers who removed the extra rule in a 2020 study found that scores on the standard test of these analogies dropped sharply.
+So directions of meaning are real, but they're tendencies, not clean arithmetic.
+There's a less charming side to this. The map learns from what people have written, and it learns our habits along with our facts. In 2016, researchers found that in a widely used set of embeddings, the step from man to woman was roughly the step from computer programmer to homemaker. Examples like that can be exaggerated by the same quiet rule, but the underlying problem is real. No one programmed it in. It was in the company the words kept. We'll come back to bias in Chapter 6.
+ Who Draws the Map?
+No one places the words by hand. So how do they find their places?
+At the start, they haven't got any. Every row of the table is filled with random numbers, and strawberry might be sitting between carburettor and Tuesday. The map is pure noise.
+Then the training begins, and it's the game from Chapter 3. The model sees some text and guesses the next token. If the guess is poor, every number that contributed is nudged a tiny amount, in whichever direction would have made the guess slightly better. That includes the numbers in the table.
+Now think about what happens to strawberry and raspberry. They turn up in similar sentences, so they're asked to help with similar guesses, so they get similar nudges. Over billions of nudges, they drift towards each other. Invoice gets nudged by quite different sentences, and drifts somewhere else.
+Nobody set out to draw a map of meaning. It appeared because it was useful. A model that treats raspberry a bit like strawberry can make a decent guess about raspberries in a sentence it has never seen. How the nudging works is the story of Chapter 6.
+And this settles a question from Chapter 3. How did the model know to score cake above Tuesday? When it has finished working on your text, it's left holding one more vector: an arrow pointing to roughly where the next word ought to be. It compares that arrow with the arrow for every token in the vocabulary. Those that match well get high scores. Those are the logits. In the fridge, cake was pointing in the right sort of direction. Tuesday wasn't.
+ Searching by Meaning
+Once meaning has a position, you can do something very practical with it: search.
+Ordinary search looks for matching words. Type how do I get my money back, and it hunts for pages with money and back in them. If the page you need is titled Refund policy, it might miss it completely.
+But a map of meaning doesn't care about matching letters. There are models designed to give a position to a whole sentence or paragraph, instead of a single token. They're called embedding models. Give one your question and it returns a vector. Give it every page on your website and it returns a vector for each. Then you look for the pages nearest to the question. Refund policy and how do I get my money back land close together, though they don't share a single word.
+This is called semantic search, and it's behind a good deal of what modern AI products do. When a chatbot answers questions about your company's documents, this is often how it finds the right page first. We'll build on it in Chapter 9.
+Open any free chatbot.
+1. Invent a word, and use it in three sentences without explaining it. Ask, "What do you think this word means, and which clues told you?"
+2. Now add a fourth sentence that spoils the obvious answer. If your florp was honey, try "The florp barked when the postman came." What does it do?
+3. Ask it, "Which word is the odd one out: hot, cold, warm, invoice?" Then ask why. Does its reason sound like company, or like meaning?
+ The Trouble with One Spot
+There's a flaw in this beautiful map, and you may have spotted it.
+Each token gets one row in the table. One row means one position. So where do you put the word bank?
+She sat on the bank and watched the ducks.
+She sat in the bank and waited for a loan.
+Those are two entirely different things, and they belong in two entirely different neighbourhoods. But it's the same tile, with the same number, so it collects the same vector from the same row. On the map, bank has to stand in one place, whatever sentence it came from. In Llama's table, its nearest neighbours include banking, banker and lender. There isn't a riverbank in sight.
+So the embedding from the table can't be the final word on what a word means. It's a first draft, the meaning you'd guess if you saw the word on its own, with no sentence around it. To get further, the word needs to look around, notice the ducks, and change its mind.
+Here's something I didn't expect to find.
+I had assumed the map would know next to nothing about spelling. After all, tile 73700 is sealed. The model never sees inside it. So I ran a test. I took more than 23,000 ordinary words from Llama's table and tried to work out, from each word's 2,048 numbers and nothing else, whether it had an R in it.
+Guessing blindly would be right half the time. The test was right 93% of the time, on words it hadn't practised on. Strawberry was one of the words it got right.
+The letters aren't visible, but they leave traces. Presumably that's because the model has read plenty of rhymes, typos, crosswords and spelling lists, where letters help with the next guess. Somewhere in those numbers there's a definite sense of R-ness.
+Then I asked a harder question. Among words that do contain an R, does this one have just one, or more than one? Now the test was right 76% of the time. When I compared only words of similar length, so that long words couldn't give the game away, it fell to 69%. Better than a coin toss, but not by nearly enough to rely on.
+So that's what the map knows. Ask whether strawberry has an R, and the answer is clear. Ask how many, and it goes blurry. Think of a friend whose name you're sure has an L in it, though you couldn't swear whether it's one or two.
+That fits the puzzle rather well. Knowing that there are R's in there somewhere, without a firm grip on how many, is just the state of mind in which you might say "two."
+There's a caution to add. My test shows the traces are there. It doesn't prove the chatbot uses them when it answers you.
+And so far, we've only looked at words standing alone. In your question, strawberry doesn't stand alone. It's surrounded by How many and R's, and somehow those words have to change what the model does with it. For that, the words have to talk to each other. That's Chapter 5.
+A language model turns each token into a long list of numbers that places it on a map learned from the company words keep, where words used in similar ways sit close together.
+Terms
+- Vector: an ordered list of numbers, which can be read as a position or a direction.
+- Embedding: a learned vector that represents a token, sentence or other item, so that similar items get similar vectors.
+- Embedding table (or matrix): one row per token in the vocabulary. The token ID selects the row.
+- Dimension: one of the numbers in the vector. Models typically use hundreds to thousands.
+- Cosine similarity: how closely two vectors point the same way, from 1 to 1, ignoring length.
+- Semantic search: finding items by comparing embeddings instead of matching keywords.
+Common questions
+What is an embedding, and why use one? It's a learned vector for a token or text. Token IDs are arbitrary labels; embeddings let a model treat similar things similarly.
+How are token embeddings learned? They start random and are adjusted during training along with the model's other parameters. Tokens used in similar contexts receive similar updates and end up close together.
+Why cosine similarity instead of straight-line distance? It compares direction and ignores length, which often carries little about meaning. For vectors scaled to length 1, both give the same ranking.
+How do static and contextual embeddings differ? A static embedding is the same wherever the word appears, so bank has one vector. A contextual one is updated by the surrounding words, so the two banks differ.
+Common mistake
+"Close together means they mean the same." It means they're used in similar ways. Opposites such as hot and cold are often close.
+ Attention: How the Pieces Talk
+Read these two sentences:
+We rowed down the river and stopped at the bank.
+She needed a loan, so she went to the bank.
+Same word, bank. Two completely different meanings. You didn't stumble for a second. You knew the first bank was grassy and the second had a cashier. But how?
+You looked at the other words. River told you one thing. Loan told you another. The meaning of bank wasn't inside the word at all. It came from its neighbours.
+Now try a harder one:
+The trophy didn't fit in the suitcase because it was too big.
+What was too big? The trophy, obviously.
+The trophy didn't fit in the suitcase because it was too small.
+What was too small? The suitcase, obviously.
+Change one word, big to small, and it points to something completely different. To get that right, you need to know a bit about trophies, suitcases and how things fit inside other things. And you did all of that in a heartbeat, without noticing you were doing anything at all.
+ The Problem with Maps
+In Chapter 4, we gave every token a position on a map of meaning. But a map has a problem here. The token bank gets one position. One. Whether it's a riverbank or a high-street bank, it starts in the same place.
+So the model needs a way for words to change each other's meaning. River has to be able to reach over and nudge bank towards the water. Loan has to be able to nudge it towards the cashier.
+That's what attention does.
+ A Dinner Party for Words
+Picture every token in your sentence as a guest at a dinner party. Each one arrives carrying its vector from Chapter 4, a first draft of what it means.
+Before anyone decides what to say, each guest glances around the table. Some of the others matter more to them than the rest. Bank pays close attention to river, and rather less to we. Then each guest updates what it means, based on what it heard.
+And then they all do it again. And again. A modern model holds dozens of rounds of these conversations, one after another, and by the end every token means something far more specific than it did when it walked in.
+I wanted to see this happen, so I ran the small Llama model from Chapter 4 and recorded what bank was looking at in two different sentences:
+In the first sentence, bank gives river about four times as much attention as it gives the at the start. In the second, loan stands out from everything around it. Notice that it isn't tidy. Bank also spends plenty of attention on itself and on the little words just before it. Real dinner parties have small talk too.
+And does the looking change anything? Here's what happened to the meaning of bank as it went through the model, round by round:
+At the far left, before any conversation, all the banks are identical. They're the same tile, from the same row of the table. Then the talking starts. Two river banks stay close to one another all the way through. But a river bank and a money bank move sharply apart, and within five rounds their similarity has fallen from 1 to about 0.37.
+One tile went in. Two meanings came out. Engineers call the vector a word starts with its static embedding, and the one it ends up with a contextual embedding, because it has been shaped by its context.
+ Three Things Every Guest Brings
+"Glances around the table" is a nice picture, but a computer can't glance. So what actually happens?
+Suppose every guest at this party brings three cards.
+The first says what I'm looking for. Bank might be holding a card that says, in effect, anything here about water or money?
+The second is a name badge, saying what I can offer. River wears a badge along the lines of water, geography.
+The third is what I'll tell you, the message a guest passes on if you turn out to be interested.
+Now each guest compares its own looking-for card with every badge at the table. A good match means "I should listen to you." A poor match means "nice to meet you," and not much else.
+Engineers call the three cards the query, the key and the value. If you've ever seen "QKV" in an article and quietly closed the tab, that's all it is. (And this is where the KV cache in Chapter 3 gets its name. The saved notes are the keys and values of every earlier token, so nobody has to write out their badge twice.)
+Each card is a list of numbers, made from the token's own vector. No one writes the cards by hand. How to make a useful card is something the model learns during training, by the same nudging that drew the map.
+ One Guest, Step by Step
+Let's follow bank through a single round, with numbers I've made up to keep it simple. The sentence so far is the ducks, the river, the bank, and we'll look at just four of the guests.
+Step one: match. Compare bank's query with each guest's key. This gives a score, and the higher it is, the better the match.
+Step two: share out. Turn the scores into percentages that add up to 100. This is softmax again, the very same recipe from Chapter 3.
+Step three: listen. Take each guest's message, in proportion to its share: 64% of what river has to say, 24% of ducks, and so on. Blend them into one.
+Step four: update. Add the blend to what bank already meant.
+That last step matters. The message is added. It doesn't replace anything. Bank doesn't stop being bank. It becomes bank, with a strong flavour of water.
+And that's attention. There's no understanding hidden in step three, and no little person reading the cards. It's matching, sharing, blending and adding. Everything impressive about it comes from having very good cards.
+Shrink meaning to just two numbers again: (water, money). Suppose the messages are river (9, 0), ducks (7, 0), the (0, 0) and bank (5, 5), because a bank on its own could be either.
+- Water: 64% of 9, plus 24% of 7, plus 9% of 5 = 7.9
+- Money: 9% of 5 = 0.4
+Add that to bank's starting meaning of (5, 5) and you get roughly (12.9, 5.4). What began perfectly balanced now leans firmly towards the water.
+In a paper, you'd see all four guests' sums written in one line:
+You already know what it says. Compare the queries with the keys ($QK^{T}$), turn the scores into shares (softmax), and use the shares to blend the values ($V$). The only new part is $sqrt{d}$, where $d$ is the length of a key. Longer lists of numbers give bigger scores, and dividing keeps them in a sensible range.
+ Many Conversations at Once
+One conversation per round isn't enough. In She needed a loan, so she went to the bank, there's a lot to sort out. What kind of bank is it? Who is she? Who did the going?
+So every round holds many conversations at the same time, each with its own set of cards, and each free to listen for something different. Each of these is called an attention head. At the end of the round, whatever the heads heard is combined. Our little Llama runs 32 heads side by side in each of its 16 rounds. That's 512 in all.
+What do they listen for? Nobody assigns them jobs. Researchers have to look inside afterwards and work out what each has become. Many heads are a puzzle. But a few have jobs so clear that you can watch them work.
+My favourite is a kind called an induction head. Its rule is wonderfully simple: find the last time this token appeared, and look at whatever came next.
+To catch one in action, I made up a name that the model is very unlikely to have seen, and gave it this:
+ The chef Oluwaseun Priya cooked dinner. Everyone thanked the chef Oluwaseun
+What comes next? You know, because you've just read it. The model can't have memorised the answer. But here's where one of its heads was looking:
+It put 84% of its attention on a single token: Pri, the first piece of Priya, the very thing that followed last time. The model as a whole then gave Pri a 97% chance of being next.
+This simple trick is more powerful than it looks. It lets a model use something it met for the first time a moment ago, on this page and in this conversation. Researchers at Anthropic, who described these heads in 2022, think they're an important part of how models pick up a new pattern from a few examples in your prompt.
+ The Quiet Corner of the Room
+If you look at raw attention for the first time, something odd jumps out. I left it out of the picture of bank, and I should own up.
+In almost every sentence, a great many heads spend most of their attention on the very first token. In our Llama, that's an invisible marker that only means "the text starts here." In a string of random words, it soaked up about 63% of all the attention.
+Why stare at something with nothing to say? Because of step two. The shares must add up to 100%. A head that finds nothing useful this time can't simply look away. It needs somewhere harmless to put its attention, and the first token makes a handy place. Researchers call it an attention sink. Think of a guest politely studying the wallpaper.
+It's a useful warning, too. It's tempting to look at a chart of attention and say, "Look, this is what the model was thinking about." Attention tells you where information could flow. It isn't a transcript of the model's reasoning.
+ Who Sat Where?
+There's something missing from our dinner party. Compare:
+Dog bites man.
+Man bites dog.
+The same three guests, but one of these is news. With only the cards we've described, attention couldn't reliably tell the two apart. Matching queries to keys says nothing about where anyone is sitting. As far as the cards are concerned, a sentence is a bag of words.
+So models have to be told the order. The idea is called positional encoding: mix something about each token's place into the numbers. The first transformers added a kind of seat number to each vector. Many of today's models use a neater approach called rotary position embedding, which turns each query and key through an angle that depends on its place in line. When two tokens are compared, what counts is the difference between their angles, or in other words, how far apart they're sitting.
+That's how a head can learn a rule like "look at the word just before me," which turns out to be very useful indeed.
+ No Peeking
+Now for a rule that surprises most people. At this dinner party, you can only look at guests who arrived before you.
+When the model works on bank, it can see everything to the left of bank. It can't see anything to the right. This is called causal masking. The tokens to come are masked, like covering the answers at the back of a puzzle book.
+The reason lies in the job. The model is trained to guess the next token. If it could peek at the next token, there'd be nothing to guess.
+At the end of Chapter 4, I said that bank needed to notice the ducks. But look at the sentence I gave you: She sat on the bank and watched the ducks. The ducks come after the bank. In a model like this one, bank never sees them at all. So how does it ever get sorted out?
+By the later tokens. When ducks arrives, it can look back at bank. So can every token after it. The understanding isn't lost. It just collects further along the line.
+And that brings us back to the trophy. Look where it stands:
+The trophy didn't fit in the suitcase because it ...
+At this point, it can look back at both trophy and suitcase. I checked, and some heads look hard at one and some at the other. But the word that settles the matter, big or small, hasn't happened yet. No amount of attention at it can decide. The model has to carry both possibilities forward and settle things when the clue arrives.
+Can it manage that? I tried two models. The small Llama, with about a billion parameters, failed. Asked what was too big, it said the trophy. Asked what was too small, it still said the trophy. The larger one from Chapter 3, with about 14 billion, got both right, and was close to 100% sure each time.
+Same kind of machine, same dinner party. The larger one simply had more rounds, more heads and much more room for what it had learned about trophies and suitcases.
+ Readers and Writers
+Not every model has to follow the no-peeking rule. It depends on the job.
+If you want a model that reads, to sort emails, say, or to tell whether a review is happy or cross, then the whole text is already there. Nothing needs guessing one word at a time, so every token can look in both directions. A model like this is called an encoder. The best known is BERT, released by Google in 2018. Many of the embedding models behind the semantic search in Chapter 4 are encoders too.
+If you want a model that writes, it has to work from left to right and never peek. That's a decoder. The GPT family and Llama are decoders, and so are nearly all the models behind today's chatbots.
+You can also join the two together: an encoder reads the whole input, and a decoder writes the output while looking back at what the encoder made of it. It's a natural fit for translation, and that's exactly what it was invented for.
+ The T in GPT
+In 2017, eight researchers, most of them at Google, published a paper on machine translation with one of the most confident titles in computer science: "Attention Is All You Need."
+Attention itself wasn't new. Earlier systems had used it as a helper. But those systems read text one word at a time, passing a summary along like a whispered message, and by the end of a long sentence the beginning had often faded. The paper's bold move was to throw that part away and let attention do the job. Every word could look directly at any other, however far off. And because all the words of a text could be processed at the same time during training, instead of queuing up, it could learn from far more text in the same time.
+They called their design the transformer. It's the T in GPT, which stands for generative pre-trained transformer.
+Despite the title, attention isn't quite all you need. Each round, properly called a layer or block, has two halves:
+First the tokens talk. That's attention. Then each token goes off and thinks alone, passing what it has just heard through a small network of its own. This second half is called the feed-forward layer. No information moves between tokens there, but it holds a large share of the model's parameters, and researchers have found evidence that much of its factual knowledge lives there. If you were wondering where "strawberries are red" is kept, this is one of the best places to look.
+Talk, think, talk, think. Our small Llama does it 16 times. The largest version of GPT-3 did it 96 times. Then the vector for the last token is compared with the whole vocabulary, out come the logits, and we're back at the top of Chapter 3.
+Making the "think alone" half bigger tends to make a model more capable, but also slower, because every token passes through all of it.
+A design called mixture of experts gets round this. Instead of one big network, each layer has several smaller ones, called experts, and a tiny router that sends each token to only a few of them. A model called Mixtral, released by the French company Mistral, has eight experts in each layer and uses two of them for each token. In total it has 47 billion parameters, but any one token uses only about 13 billion.
+The name is a little misleading. The experts aren't "the maths one" and "the poetry one." What each specialises in is learned, and it's often hard to describe.
+ Why Long Conversations Cost So Much
+If every guest looks at every guest who came before, the glances add up quickly.
+With 10 tokens, there are 55 pairs to compare (counting each token's glance at itself). With 1,000, there are about half a million. With 2,000, there are about two million. Double the text and you roughly quadruple the comparisons. And that's for one head, in one layer.
+Engineers say that attention is quadratic in the length of the text. It's a big part of the reason long documents are slow and expensive to process, and why the desk in Chapter 3 has an edge at all. The KV cache saves the model from redoing old comparisons, but it can't make them free. Every new token still has to look back over everything before it, and all those saved keys and values take up memory. A lot of clever engineering goes into softening this.
+Open any free chatbot.
+1. Ask, "The trophy didn't fit in the suitcase because it was too small. What was too small?" Then change small to big.
+2. That example is famous, so the chatbot may simply have seen it before. Invent your own with the same shape: "The piano wouldn't go through the door because it was too ..." Try both wide and narrow.
+3. Now make the clue arrive late. "Priya told Zoe that she had won. Zoe was thrilled for her. Who won?" Which word gave it away, and where in the text was it?
+So can attention rescue us? The tiles can talk now. Can't strawberry simply tell How many R's what it's made of?
+It can only pass on what it has. And what does it have? One tile, one vector, and, as we found in Chapter 4, a clear sense that there's an R in there somewhere and a blurry sense of how many. Attention can carry that blur anywhere in the sentence. It can't sharpen it. The guests can talk all night, but none of them can cut the strawberry open.
+Now watch what happens if we cut it open for them. I gave the small Llama the word spelled out, with a space between each letter:
+ s| t| r| a| w| b| e| r| r| y
+Then I asked it about each r, and looked at where the attention went from that last r in the question. One head, in the very first layer, had found them. It gave the three R's 17%, 15% and 13% of its attention. No other letter got more than 3%.
+It's the same model with the same kind of attention. The only difference is that now there are three separate R's sitting at the table, and three things can be looked at. One solid tile can't be looked at three times.
+Finding them isn't the same as counting them. The model still has to add up what it found, and a small model can easily fumble that. But it has gone from an impossible job to a merely difficult one, and the only thing we changed was how the word was cut. We'll put that to work in Chapter 7.
+First, though, there's something I've been putting off. The map, the cards, the heads and their jobs: I keep saying the model learned them. Billions of numbers, and nobody set a single one by hand. So who did? That's Chapter 6.
+Attention lets every token look back at the others, decide which ones matter and blend in what they have to say, so that a word's meaning comes from its context and not from the word alone.
+Terms
+- Attention: each token takes in a weighted mix of information from other tokens.
+- Query, key, value: what a token looks for, what it offers for matching, and what it passes on.
+- Attention head: one of several attention operations that run in parallel, each with its own learned weights.
+- Positional encoding: how a model is given word order. Rotary embeddings are a common method.
+- Causal masking: stopping a token from attending to later ones, so the model can't see what it must predict.
+- Transformer layer: attention followed by a feed-forward network, with each result added to its input.
+- Encoder and decoder: an encoder reads in both directions; a decoder generates from left to right.
+Common questions
+How does attention work? Compare a token's query with every key, turn the scores into weights with softmax, use them to average the values, and add the result to the token's vector.
+Why use several heads? Each can track a different relationship, such as the previous word, an earlier repeat or a related noun.
+Why did transformers replace older designs? Any token can attend directly to any other, and training can process all the tokens in a text in parallel.
+Why is long context expensive? Standard attention compares every pair of tokens, so doubling the length roughly quadruples the work.
+Common mistake
+"Attention shows what the model was thinking." It shows where information can flow. High attention on a token doesn't prove that it decided the answer.

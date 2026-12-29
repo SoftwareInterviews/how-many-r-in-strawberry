@@ -1,0 +1,40 @@
+Output of the original run, which Chapter 6 and its loss chart quote.
+It used the same model, text and settings as tiny_model.py. See the README for why a rerun
+writes different text.
+
+LEARNING, THEN MEMORISING (stopped at step 1717)
+
+  step  training  unseen
+     0     4.484   4.486
+    10     3.053   3.062
+    25     2.716   2.736
+    50     2.543   2.537
+   100     2.420   2.428
+   200     2.084   2.090
+   300     1.598   1.707
+   400     1.309   1.567
+   500     1.031   1.600
+   600     0.732   1.818
+   700     0.459   2.120
+   800     0.329   2.363
+  1000     0.219   2.626
+  1250     0.177   2.943
+  1500     0.144   3.137
+
+Step 100 writes:
+  The model serresery leatwberis, t thay sene onin olisimoid ly anthan al lle apafothat ser ...
+
+Step 400 writes:
+  The model different that times, there'rnough its of is gives.
+  So was all leave for attentions, on one fear through and word attention hroughs much the mails, ca
+
+Step 1717 writes:
+  doesn't products by it keeps." Words that turn up in the same kinds of places tend to mean the
+  same kinds of things. Honey and jam both get spread on toast. Honey and invoice rarely share one
+  word a single chance, unt. It was a probabilities on of dreusly the same large length ...
+
+LEARNING RATES (loss on unseen text every 50 steps, up to step 300)
+
+  0.00001  4.49 3.69 3.54 3.35 3.23 3.14 3.07   The model V trd8erWthe tche4islhK tP yrTehFCoxi...
+  0.001    4.49 2.61 2.48 2.41 2.27 2.07 1.86   The model simrase at satchings, text you has sime. ...
+  0.1      4.49 3.24 3.13 3.12 3.12 3.13 3.12   The model s trdseu t sa c riislht ui errehe ...

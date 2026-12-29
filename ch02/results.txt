@@ -1,0 +1,44 @@
+Splits
+  ok  GPT-4 'strawberry': str|aw|berry
+  ok  GPT-4o 'strawberry': st|raw|berry
+  ok  GPT-4 "How many r's are in strawberry?": How| many| r|'s| are| in| strawberry|?
+  ok  GPT-4 'Strawberry': Str|aw|berry
+  ok  GPT-4 'STRAWBERRY': ST|RAW|B|ERRY
+  ok  GPT-4 '"strawberry"': "|str|aw|berry|"
+  ok  GPT-4 ' raspberries':  rasp|berries
+  ok  GPT-4 ' strawberry':  strawberry
+  ok  GPT-4 ' strawbery':  straw|bery
+  ok  GPT-4 'strawberries': str|aw|berries
+  ok  GPT-4 ' unhappiness':  unh|appiness
+  ok  GPT-4 '9.11': 9|.|11
+  ok  GPT-4 '9.9': 9|.|9
+  ok  GPT-4 '1234567': 123|456|7
+  ok  GPT-4o '人工智能': 人工|智能
+  ok  GPT-4o 'படித்துக்கொண்டிருந்தேன்': ப|ட|ித்த|ுக்க|ொண்ட|ிருந்த|ேன்
+
+Token numbers in GPT-4
+  ok  'str': [496]
+  ok  'aw': [675]
+  ok  'berry': [15717]
+  ok  ' strawberry': [73700]
+
+Berries with a space in front: tokens in GPT-2, GPT-4 and GPT-4o
+      ' raspberry': [' raspberry', ' raspberry', ' raspberry']
+      ' blueberry': [' blue|berry', ' blue|berry', ' blueberry']
+      ' strawberry': [' strawberry', ' strawberry', ' strawberry']
+
+Tokens per word
+  ok  草莓: [None, 5, 2]
+  ok  படித்துக்கொண்டிருந்தேன்: [69, 31, 7]
+
+The token tax: GPT-4 and GPT-4o
+  ok  I love eating strawberries.: [5, 5]
+  ok  我爱吃草莓。: [11, 6]
+  ok  எனக்கு ஸ்ட்ராபெர்ரி சாப்பிடப் பிடிக்கும்.: [52, 17]
+
+Vocabulary sizes
+      GPT-2: 50,257
+      GPT-4: 100,277
+      GPT-4o: 200,019
+
+Everything matches the book.

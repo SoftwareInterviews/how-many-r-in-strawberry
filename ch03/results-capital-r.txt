@@ -1,0 +1,90 @@
+qwen2.5-14b-instruct
+
+=== How many R's are in the word "strawberry"?
+  after 'There are':
+   99.98%  ' no'
+    0.02%  ' '
+    0.00%  ' zero'
+    0.00%  ' two'
+
+  after 'The word ... contains':
+   60.25%  ' two'
+   39.62%  ' '
+    0.05%  ' no'
+    0.05%  ' one'
+
+   5 of 15: There are no R's in the word "strawberry". The word contains the letters s, t, r
+   3 of 15: There are no R's in the word "strawberry."
+   3 of 15: There are no R's in the word "strawberry".
+   1 of 15: There are no R's in the word "strawberry". The letters in "strawberry" are S
+   1 of 15: There are no R's in the word "strawberry." The correct spelling is strawberry with two Rs: s
+   1 of 15: There are no R's in the word "strawberry." The word consists of the letters s, t,
+   1 of 15: There are no R's in the word "strawberry". The word consists of the letters s-t-r-a
+
+=== How many r's are in the word "strawberry"?
+  after 'There are':
+   82.60%  ' '
+   12.65%  ' no'
+    4.74%  ' two'
+    0.01%  ' three'
+
+  after 'The word ... contains':
+   90.16%  ' two'
+    9.59%  ' '
+    0.22%  ' one'
+    0.01%  ' no'
+
+   6 of 15: There is one 'r' in the word "strawberry".
+   3 of 15: There are 2 'r's in the word "strawberry".
+   1 of 15: There is one 'r' in the word "strawberry."
+   1 of 15: There is one "r" in the word "strawberry."
+   1 of 15: There are 2 r's in the word "strawberry".
+   1 of 15: There are no "r"s in the word "strawberry." The correct answer would be zero. However,
+   1 of 15: There are no "r"s in the word "strawberry". The word contains the letters s, t,
+   1 of 15: There are 2 r's in the word "strawberry."
+
+=== How many R's are in the word "STRAWBERRY"?
+  after 'There are':
+  100.00%  ' '
+    0.00%  ' no'
+    0.00%  ' two'
+    0.00%  ' **'
+
+  after 'The word ... contains':
+   99.88%  ' '
+    0.11%  ' two'
+    0.00%  ' **'
+    0.00%  ' no'
+
+  14 of 15: There is 1 'R' in the word "STRAWBERRY".
+   1 of 15: There is 1 "R" in the word "STRAWBERRY".
+
+=== How many P's are in the word "apple"?
+  after 'There are':
+   99.93%  ' '
+    0.07%  ' two'
+    0.00%  ' no'
+    0.00%  ' three'
+
+  after 'The word ... contains':
+   56.63%  ' one'
+   36.30%  ' '
+    6.95%  ' only'
+    0.11%  ' two'
+
+  15 of 15: There is 1 'P' in the word "apple".
+
+=== How many p's are in the word "apple"?
+  after 'There are':
+   99.34%  ' '
+    0.66%  ' two'
+    0.00%  ' no'
+    0.00%  ' three'
+
+  after 'The word ... contains':
+   95.70%  ' '
+    3.61%  ' one'
+    0.69%  ' only'
+    0.00%  ' two'
+
+  15 of 15: There is 1 'p' in the word "apple".

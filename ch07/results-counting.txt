@@ -1,0 +1,48 @@
+qwen2.5-14b-instruct
+  word          letter  truth  straight answer     spelled out for it  works it out        checks each letter  
+  strawberry    r       3      2  x                2  x                2  x                3                   
+  raspberry     r       3      2  x                2  x                2  x                3                   
+  mississippi   s       4      1  x                4                   4                   4                   
+  banana        a       3      3                   3                   3                   3                   
+  bookkeeper    e       3      3                   3                   3                   3                   
+  refrigerator  r       4      3  x                2  x                3  x                4                   
+  assessment    s       4      3  x                3  x                2  x                5  x                
+  parallel      l       3      3                   3                   2  x                3                   
+  committee     t       2      2                   2                   1  x                2                   
+  referrer      r       4      3  x                3  x                4                   4                   
+  possession    s       4      2  x                3  x                4                   4                   
+  cappuccino    c       3      3                   3                   2  x                3                   
+
+  right: straight answer 5/12, spelled out for it 6/12, works it out 5/12, checks each letter 11/12
+
+The strawberry, letter by letter:
+s t r a w b e r r y
+
+1. s - No
+2. t - No
+3. r - Yes
+4. a - No
+5. w - No
+6. b - No
+7. e - No
+8. r - Yes
+9. r - Yes
+10. y - No
+
+Count of "yes": 3
+
+Answer: 3
+
+The strawberry, worked out with a running count:
+s
+t
+r
+a
+w
+b
+e
+r
+1
+y
+
+Answer: 2

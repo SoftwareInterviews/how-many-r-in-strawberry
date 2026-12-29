@@ -1,0 +1,12 @@
+More text, same model (192 numbers per vector, 4 layers)
+    4,905 characters: loss 2.60   (stopped at step 175)
+    9,811 characters: loss 2.54   (stopped at step 250)
+   19,623 characters: loss 2.24   (stopped at step 325)
+   39,246 characters: loss 1.86   (stopped at step 450)
+   78,493 characters: loss 1.54   (stopped at step 550)
+
+More parameters, same text
+     21,733 parameters: loss 1.78   (stopped at step 2425)
+     71,029 parameters: loss 1.61   (stopped at step 1750)
+    364,405 parameters: loss 1.59   (stopped at step 850)
+  1,837,141 parameters: loss 1.55   (stopped at step 550)

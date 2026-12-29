@@ -1,0 +1,12 @@
+qwen2.5-14b-instruct
+  digits   right   average confidence
+  2 x 2    37/40   98%
+  1 x 4    40/40   100%
+  2 x 3    24/40   72%
+  3 x 3    10/40   42%
+
+  how sure it was   questions   average confidence   actually right
+    0- 25%            23             6%                 9%  (2/23)
+   25- 50%            14            37%                14%  (2/14)
+   50- 95%            16            72%                38%  (6/16)
+   95-100%           107           100%                94%  (101/107)

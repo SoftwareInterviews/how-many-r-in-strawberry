@@ -1,0 +1,6 @@
+1e-05: loss on unseen text [4.49, 3.69, 3.54, 3.35, 3.23, 3.14, 3.07]
+  writes: 'The model V trd8erWthe tche4islhK tP yrTehFCoxiHOjl) imgi0 l7Oa$wGaO Y'
+0.001: loss on unseen text [4.49, 2.61, 2.48, 2.41, 2.27, 2.07, 1.87]
+  writes: 'The model sit.\nSeart sa che word extly sund oning liss give than wad t'
+0.1: loss on unseen text [4.49, 3.61, 3.13, 3.12, 3.11, 3.12, 3.12]
+  writes: 'The model s trdseu t sa c riislht ui errehe  sia olisi gi0 dtna$w ad e'

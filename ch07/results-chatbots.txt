@@ -1,0 +1,62 @@
+Letter counting in four chatbot apps, asked by hand. Each question in a new chat unless noted.
+
+28 December 2026, ChatGPT, one chat, both questions
+  how many s in missisippi               ChatGPT: 4   (correct: 3; "mississippi" has 4)
+  how many a's in paediatrician          ChatGPT: 2   (correct: 3; "pediatrician" has 2)
+
+28 December 2026, question 1: How many A's are in the word "paediatrician"?   Correct: 3
+  ChatGPT      2   wrong. No model name shown.
+  Gemini       3   right. "Auto" mode; a "Show code" link suggests it ran code. Typed as "a's".
+  Grok         3   right. "Fast" mode; marked the three letters in bold. Typed as "a's".
+  Perplexity   3   right in the end. Search mode, 10 sources. Opened with "has two A's", spelled the
+                   word out and changed to three. Also said "pediatrician" has just one A (it has 2).
+
+28 December 2026, scouting for trick questions (not a fair sample: these were chosen to cause mistakes)
+  how many i's are in "floccinaucinihilipilification"?   Correct: 9
+    Perplexity   8   wrong.
+  write a ten-word sentence about fruit without using the letter e
+    Perplexity   wrong twice: "Oranges, mangos, kiwis, figs, and plums bring joy to our dull, rainy days."
+                 13 words, and "Oranges" has an e. It then said: "Counting the words gives ten, but
+                 "to" and "our" are fine, and the sentence has no e anywhere." Search mode, 10 sources.
+    ChatGPT, Gemini, Grok   noted as right at the time, but the sentences weren't kept, so don't rely on this.
+  the surgeon, who is the boy's father, says "i can't operate on this boy, he's my son." who is the surgeon to the boy?
+    Correct: his father
+    Perplexity   contradicts itself (exact words below)
+    ChatGPT, Gemini, Grok   right
+  write one sentence that says exactly how many letters it contains. write the number as a word
+    Letters counted by program, without spaces or punctuation.
+    ChatGPT      right: "This sentence contains thirty-six letters." (36)
+    Gemini       right: "This sentence contains thirty-eight letters." (38)
+    Grok         right: "This sentence has thirty-three letters." (33)
+    Perplexity   right in the end. Began with "This sentence contains thirty-one letters." (it has 36), counted
+                 it word by word, said "the sentence needs correcting", and changed it to thirty-six (36).
+
+28 December 2026, asked again for Chapter 8, which uses only the fruit question. Words and letters
+checked by program.
+  how many a's are in "paediatrician"?
+    ChatGPT 2 (wrong)   Gemini 3 (right). Its code: word.lower().count("a"), output 3 [1, 5, 11]
+  write a ten-word sentence about fruit without using the letter e
+    ChatGPT      wrong: "Apples, mango, and kiwi bring joy with vivid, juicy flavors." 10 words, e in "Apples"
+    Gemini       right: "Crisp plums, guava, and juicy figs adorn a bright bowl." 10 words, no e
+    Perplexity   the thirteen-word "Oranges" sentence above
+  the surgeon question
+    ChatGPT      right: "The surgeon is the boy's father."
+    Perplexity   contradicts itself: "The surgeon is the boy's mother. Your version states the surgeon is the
+                 boy's father, so there's no riddle left: the surgeon is simply his father, ..."
+
+28 December 2026, asked once in each app
+  how many r's are in "strawberry"?     All four: 3 (right). Used in the Epilogue.
+  finish this sentence in under ten words: "i opened the fridge, and to my surprise, there was a"     Used in Chapter 3.
+    Perplexity   i opened the fridge, and to my surprise, there was a leftover pizza
+    Grok         tiny dancing elephant wearing a top hat
+    ChatGPT      Penguin wearing sunglasses, holding a tiny umbrella
+    Gemini       tiny penguin wearing a scarf, calmly eating my leftover cheesecake
+
+28 December 2026, asked once in each app. Used in Chapters 2 and 9.
+  "ஸ்ட்ராபெர்ரி" என்ற சொல்லில் எத்தனை எழுத்துகள் உள்ளன?     (How many letters are in "strawberry"?) Correct: 6; Unicode code points: 12
+    Gemini       wrong: says 8, then lists the 6 letters correctly. Right on another try, when it used its code tool:
+                 len(word) gave 12, then it counted its own typed-out list of letters, 6.
+                 Right again on a third (shown in Chapter 9): the code joined the marks to their letters
+    ChatGPT      wrong: 10, "the number may vary depending on how the letters are split"
+    Perplexity   right: 6, and adds that Unicode counts 12
+    Grok         not recorded
