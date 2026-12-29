@@ -1,0 +1,46 @@
+qwen2.5-14b-instruct, 40 documents of 40 people, seed 2026, temperature 0
+    1  to find 13   question last: missed 6, wrong 1   question first: missed 3, wrong 0   first and last: missed 3, wrong 0
+    2  to find  8   question last: missed 4, wrong 6   question first: missed 4, wrong 3   first and last: missed 3, wrong 6
+    3  to find 11   question last: missed 6, wrong 4   question first: missed 3, wrong 1   first and last: missed 4, wrong 1
+    4  to find  7   question last: missed 2, wrong 2   question first: missed 3, wrong 0   first and last: missed 1, wrong 4
+    5  to find  9   question last: missed 4, wrong 6   question first: missed 4, wrong 2   first and last: missed 4, wrong 2
+    6  to find 12   question last: missed 5, wrong 2   question first: missed 5, wrong 0   first and last: missed 5, wrong 0
+    7  to find 12   question last: missed 6, wrong 5   question first: missed 4, wrong 1   first and last: missed 6, wrong 0
+    8  to find 11   question last: missed 3, wrong 4   question first: missed 2, wrong 1   first and last: missed 2, wrong 1
+    9  to find 10   question last: missed 3, wrong 0   question first: missed 5, wrong 0   first and last: missed 4, wrong 0
+   10  to find  6   question last: missed 3, wrong 6   question first: missed 2, wrong 0   first and last: missed 3, wrong 0
+   11  to find 17   question last: missed 10, wrong 3   question first: missed 6, wrong 0   first and last: missed 9, wrong 1
+   12  to find  8   question last: missed 3, wrong 6   question first: missed 3, wrong 0   first and last: missed 2, wrong 2
+   13  to find  8   question last: missed 2, wrong 3   question first: missed 3, wrong 2   first and last: missed 4, wrong 3
+   14  to find  6   question last: missed 3, wrong 4   question first: missed 0, wrong 1   first and last: missed 1, wrong 2
+   15  to find  8   question last: missed 2, wrong 3   question first: missed 3, wrong 0   first and last: missed 2, wrong 2
+   16  to find  7   question last: missed 1, wrong 1   question first: missed 1, wrong 7   first and last: missed 1, wrong 0
+   17  to find  6   question last: missed 2, wrong 4   question first: missed 1, wrong 2   first and last: missed 1, wrong 2
+   18  to find  5   question last: missed 0, wrong 5   question first: missed 0, wrong 3   first and last: missed 1, wrong 3
+   19  to find  8   question last: missed 2, wrong 0   question first: missed 1, wrong 0   first and last: missed 1, wrong 0
+   20  to find 12   question last: missed 9, wrong 7   question first: missed 6, wrong 4   first and last: missed 5, wrong 4
+   21  to find  6   question last: missed 1, wrong 3   question first: missed 1, wrong 1   first and last: missed 0, wrong 0
+   22  to find 10   question last: missed 2, wrong 1   question first: missed 5, wrong 0   first and last: missed 4, wrong 1
+   23  to find 11   question last: missed 8, wrong 3   question first: missed 2, wrong 0   first and last: missed 4, wrong 3
+   24  to find 10   question last: missed 3, wrong 6   question first: missed 2, wrong 1   first and last: missed 2, wrong 1
+   25  to find 11   question last: missed 7, wrong 7   question first: missed 6, wrong 0   first and last: missed 6, wrong 0
+   26  to find  6   question last: missed 5, wrong 3   question first: missed 2, wrong 0   first and last: missed 2, wrong 2
+   27  to find 14   question last: missed 6, wrong 4   question first: missed 4, wrong 0   first and last: missed 3, wrong 0
+   28  to find  7   question last: missed 3, wrong 6   question first: missed 2, wrong 2   first and last: missed 1, wrong 3
+   29  to find  7   question last: missed 0, wrong 11   question first: missed 5, wrong 1   first and last: missed 4, wrong 1
+   30  to find 11   question last: missed 7, wrong 1   question first: missed 5, wrong 0   first and last: missed 3, wrong 0
+   31  to find  8   question last: missed 2, wrong 4   question first: missed 0, wrong 2   first and last: missed 2, wrong 2
+   32  to find  5   question last: missed 0, wrong 6   question first: missed 2, wrong 4   first and last: missed 1, wrong 2
+   33  to find 11   question last: missed 7, wrong 1   question first: missed 4, wrong 1   first and last: missed 7, wrong 0
+   34  to find  8   question last: missed 2, wrong 5   question first: missed 2, wrong 1   first and last: missed 1, wrong 1
+   35  to find  8   question last: missed 3, wrong 2   question first: missed 3, wrong 4   first and last: missed 3, wrong 1
+   36  to find 10   question last: missed 3, wrong 2   question first: missed 3, wrong 4   first and last: missed 2, wrong 2
+   37  to find  6   question last: missed 4, wrong 2   question first: missed 2, wrong 2   first and last: missed 0, wrong 0
+   38  to find  9   question last: missed 4, wrong 1   question first: missed 3, wrong 1   first and last: missed 4, wrong 2
+   39  to find  8   question last: missed 4, wrong 7   question first: missed 1, wrong 1   first and last: missed 2, wrong 2
+   40  to find 13   question last: missed 7, wrong 4   question first: missed 6, wrong 0   first and last: missed 5, wrong 1
+
+  363 names to find in all
+  question last   perfect lists 0/40   missed 154   wrongly added 151
+  question first  perfect lists 0/40   missed 119   wrongly added 52
+  first and last  perfect lists 2/40   missed 118   wrongly added 57

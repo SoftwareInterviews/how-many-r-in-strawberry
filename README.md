@@ -29,14 +29,17 @@ OpenAI's published tokenizers.
 | `ch04/embeddings.py` | Neighbours of *strawberry*, king − man + woman, and whether a word's vector gives away its R's | Llama file |
 | `ch05/attention.py` | Where *bank* looks, the two banks parting, an induction head, the spelled-out strawberry | Llama file |
 | `ch05/trophy.py` | The trophy and suitcase puzzle on a larger model | LM Studio |
+| `ch05/question_first.py` | Whether the question should go before or after a long page | LM Studio |
 | `ch06/tiny_model.py` | A tiny model learning to write, then memorising. Add `learning-rates` to compare three | A GPU helps |
 | `ch06/quantize.py` | Rounding a model's weights until it breaks | Llama file |
 | `ch07/counting.py` | Counting letters four ways, from a straight answer to checking each letter | LM Studio |
 | `ch07/multiplying.py` | Three-digit multiplication, blurted out and then worked out | LM Studio |
+| `ch07/verdict_last.py` | Phone contracts compared with the verdict first, then with the verdict last | LM Studio |
 | `ch07/reasoning.py` | A reasoning model thinking about the strawberry before it answers | LM Studio |
 | `ch08/confidence.py` | How sure the model is against how often it's right, and a novel that doesn't exist | LM Studio |
 | `ch08/calibration.py` | Whether "90% sure" means right nine times in ten, over 160 sums | LM Studio |
 | `ch08/making_things_up.py` | Invented books, permission not to know, answering from notes, and backing down | LM Studio |
+| `ch08/summaries.py` | Whether a short summary keeps the one condition that matters | LM Studio |
 | `ch09/tool_use.py` | A letter-counting tool and the loop that makes a model an agent | LM Studio |
 | `ch09/tool_repeats.py` | How often the model passes on the tool's answer, by wording | LM Studio |
 | `ch09/injection.py` | A web page with an instruction planted in it | LM Studio |
@@ -70,6 +73,8 @@ ChatGPT, Gemini, Grok and Perplexity.
   `results-book-run.txt` is the run the book quotes. The `-rerun` files are from a second one.
 - **How you ask matters.** In `ch07/counting.py`, the first "work it out" prompt didn't help at
   all, and a more careful one was added afterwards. Both are kept.
+- **Some scoring was checked by hand.** In `ch08/summaries.py`, the script marks one correct answer as
+  wrong because the model replied in Chinese. The note at the end of the results file explains it.
 - In `ch10/scaling.py`, every model reads one tiny text, so the larger ones run out of things to
   learn. Real scaling studies grow the text and the model together.
 - `common/llama.py` splits text with a simplified tokenizer, which is fine for the plain

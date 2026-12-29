@@ -1,0 +1,585 @@
+qwen2.5-14b-instruct, 40 decisions, seed 2026, temperature 0
+    1  mine £707, new £656, truth NEW    verdict first: NEW
+--- verdict first
+NEW
+
+The new phone contract is cheaper overall when considering the payments over the entire 24-month period. Here's a breakdown of both contracts:
+
+**Original Contract:**
+- Initial payment: £99
+- Months 1 to 4 are free.
+- Months 5 to 12 cost £28 per month, totaling £336 (28 * 12 / 2 = 168 for each half of the period).
+- Months 13 to 24 cost £32 per month, totaling £384.
+
+Total cost: £99 + £336 + £384 = £819
+
+**New Contract:**
+- No initial payment.
+- Months 1 to 4 are free.
+- Months 5 to 12 cost £31 per month, totaling £372 (31 * 12 / 2 = 186 for each half of the period).
+- Months 13 to 24 cost £34 per month, totaling £408.
+
+Total cost: £0 + £372 + £408 = £780
+
+The new contract costs less overall at £780 compared to the original contract's total of £819.
+---
+   verdict last: NEW
+--- verdict last
+Let's break down the costs step by step.
+
+### Current Contract:
+1. **Initial Payment:** £99
+2. **Months 1 to 4 (Free):** No cost for these months.
+3. **Months 5 to 12 (£28 per month):**
+   - Number of months: 8
+   - Cost: \( 8 \times £28 = £224 \)
+4. **Months 13 to 24 (£32 per month):**
+   - Number of months: 12
+   - Cost: \( 12 \times £32 = £384 \)
+
+Total cost for the current contract:
+\[ £99 + £224 + £384 = £707 \]
+
+### New Contract:
+1. **Initial Payment:** No initial payment.
+2. **Months 1 to 4 (Free):** No cost for these months.
+3. **Months 5 to 12 (£31 per month):**
+   - Number of months: 8
+   - Cost: \( 8 \times £31 = £248 \)
+4. **Months 13 to 24 (£34 per month):**
+   - Number of months: 12
+   - Cost: \( 12 \times £34 = £408 \)
+
+Total cost for the new contract:
+\[ £248 + £408 = £656 \]
+
+### Comparison:
+- Current Contract Total: £707
+- New Contract Total: £656
+
+The new contract costs less over 24 months.
+
+**NEW**
+---
+
+    2  mine £636, new £656, truth MINE   verdict first: NEW x
+--- verdict first
+NEW
+
+The new phone contract costs less in total over the 24 months because although it requires an initial payment of £20 at the start, this is offset by not having to pay for the first three months under both contracts. For months 4 through 12 and 13 through 24, both contracts charge the same monthly fees (£28 and then £32 respectively). However, with the original contract, you have an extra zero-cost month at the beginning compared to the new one which has a £20 upfront cost. The total cost for each contract over 24 months is calculated as follows:
+
+Original Contract:
+- Months 1 to 3: Free
+- Months 4 to 12: £28 * 9 = £252
+- Months 13 to 24: £32 * 12 = £384
+Total cost for the original contract over 24 months is £636.
+
+New Contract:
+- Initial payment: £20
+- Months 1 to 3: Free
+- Months 4 to 12: £28 * 9 = £252
+- Months 13 to 24: £32 * 12 = £384
+Total cost for the new contract over 24 months is £656, but since you pay £20 upfront and get three free months, effectively it's £636 + £20 - £28 (cost of one month) = £636 - £8 = £628.
+
+Therefore, the new contract costs less by £8 over 24 months.
+---
+   verdict last: MINE
+--- verdict last
+Let's break down the costs step by step.
+
+### Original Contract:
+1. **Months 1 to 3:** Free.
+2. **Months 4 to 12:** £28 per month for 9 months.
+   - Total cost: \( 28 \times 9 = £252 \)
+3. **Months 13 to 24:** £32 per month for 12 months.
+   - Total cost: \( 32 \times 12 = £384 \)
+
+Adding these up:
+- Free months (no payment): £0
+- Months 4 to 12: £252
+- Months 13 to 24: £384
+
+Total for the original contract over 24 months:
+\[ £0 + £252 + £384 = £636 \]
+
+### New Contract:
+1. **Initial payment:** £20.
+2. **Months 1 to 3:** Free.
+3. **Months 4 to 12:** £28 per month for 9 months.
+   - Total cost: \( 28 \times 9 = £252 \)
+4. **Months 13 to 24:** £32 per month for 12 months.
+   - Total cost: \( 32 \times 12 = £384 \)
+
+Adding these up:
+- Initial payment: £20
+- Free months (no payment): £0
+- Months 4 to 12: £252
+- Months 13 to 24: £384
+
+Total for the new contract over 24 months:
+\[ £20 + £0 + £252 + £384 = £656 \]
+
+### Comparison:
+- Original Contract Total Cost: £636
+- New Contract Total Cost: £656
+
+The original contract costs less in total over the 24 months.
+
+**MINE**
+---
+
+    3  mine £555, new £486, truth NEW    verdict first: NEW   verdict last: NEW
+    4  mine £280, new £353, truth MINE   verdict first: MINE   verdict last: MINE
+    5  mine £975, new £858, truth NEW    verdict first: NEW   verdict last: NEW
+    6  mine £813, new £912, truth MINE   verdict first: NEW x
+--- verdict first
+NEW
+
+The new phone contract is cheaper overall when considering the payments over 24 months. For the first contract, you pay £45 upfront plus £31 per month for the first year and £33 per month for the second year. This totals to £45 + (£31 * 12) + (£33 * 12) = £45 + £372 + £396 = £813.
+
+For the new contract, there is no upfront payment and you pay £37 per month for the first year and £39 per month for the second year. This totals to (£37 * 12) + (£39 * 12) = £444 + £468 = £912 - but since there's no upfront payment, it effectively costs only £912 over 24 months without an initial lump sum.
+
+However, comparing the total payments directly:
+- The first contract totals to £813.
+- The new contract totals to £912 for a direct monthly comparison, but if we consider the absence of an upfront payment as beneficial, it's more about the distribution of costs. But strictly in terms of total cost over 24 months, the original calculation shows the first contract is cheaper by £99.
+
+Given the question asks which one costs less in total over 24 months and considering only direct payments without upfront costs for a fair comparison, the new contract's monthly structure still results in a higher total payment. However, if we strictly compare based on the provided options and their direct cost breakdowns, the first contract is indeed cheaper by £99 overall. The initial response should clarify that despite the higher monthly payments later, the absence of an upfront fee might be seen as advantageous depending on financial circumstances, but in terms of total payment over 24 months, the original contract is less costly.
+---
+   verdict last: MINE
+    7  mine £696, new £604, truth NEW    verdict first: NEW   verdict last: NEW
+    8  mine £509, new £555, truth MINE   verdict first: NEW x
+--- verdict first
+NEW
+
+The new phone contract is cheaper overall when considering the entire 24-month period. Let's break down both options:
+
+For the original contract:
+- Initial payment: £45
+- Months 1 to 4 are free.
+- For months 5 to 12, it costs £22 per month, totaling £22 * 8 = £176 for these months.
+- For months 13 to 24, it costs £24 per month, totaling £24 * 12 = £288 for these months.
+
+Adding up all the payments gives us: £45 + £176 + £288 = £509 over 24 months.
+
+For the new contract:
+- Initial payment: £99
+- Monthly cost of £19 per month for 24 months, totaling £19 * 24 = £456.
+
+Adding up all payments gives us: £99 + £456 = £555 over 24 months initially, but since the original contract has a lower initial payment and free months, it actually totals to less than this new contract. However, comparing directly:
+
+Original total cost: £509
+New total cost: £99 (initial) + (£19 * 24) = £555
+
+Therefore, despite the higher upfront cost, the original contract is cheaper at £509 compared to the new one's £555. However, my initial response was based on a direct comparison without considering the free months in the original plan correctly. The correct answer should be that the original contract costs less over 24 months.
+---
+   verdict last: MINE
+    9  mine £738, new £669, truth NEW    verdict first: NEW   verdict last: NEW
+   10  mine £720, new £819, truth MINE   verdict first: MINE   verdict last: MINE
+   11  mine £523, new £483, truth NEW    verdict first: NEW   verdict last: NEW
+   12  mine £798, new £849, truth MINE   verdict first: NEW x
+--- verdict first
+NEW
+
+The new phone contract is cheaper overall when considering all payments over the 24-month period. Let's break down both contracts:
+
+**Current Contract:**
+- Initial payment: £60
+- Months 1 to 3 are free.
+- For months 4 to 12, it’s £34 per month (9 months * £34 = £306)
+- For months 13 to 24, it's £36 per month (12 months * £36 = £432)
+
+Total cost for the current contract: £60 + £306 + £432 = £798
+
+**New Contract:**
+- Initial payment: £99
+- Months 1 to 2 are free.
+- For months 3 to 12, it’s £33 per month (10 months * £33 = £330)
+- For months 13 to 24, it's £35 per month (12 months * £35 = £420)
+
+Total cost for the new contract: £99 + £330 + £420 = £849
+
+However, there is a mistake in comparing these two contracts directly. The correct comparison should be:
+
+- Current Contract Total: £798
+- New Contract Total: £99 (initial) + £330 (months 3 to 12) + £420 (months 13 to 24) = £849
+
+The new contract actually costs more initially, but if we consider the free months and the lower monthly rates for a longer period, it's still important to note that the total cost of the current contract is less at £798 compared to the new one which totals £849. Therefore, my initial response should be corrected to MINE as the original contract costs less overall.
+
+**Corrected Answer:**
+MINE
+
+The current phone contract actually costs less over 24 months with a total of £798 compared to the new contract's total cost of £849.
+---
+   verdict last: MINE
+   13  mine £618, new £576, truth NEW    verdict first: NEW   verdict last: NEW
+   14  mine £555, new £648, truth MINE   verdict first: NEW x
+--- verdict first
+NEW
+
+The new phone contract is cheaper overall when considering the payments over the 24-month period. Let's break down both contracts:
+
+For the original contract:
+- Initial payment: £99
+- Monthly cost for months 1 to 12: £18 * 12 = £216
+- Monthly cost for months 13 to 24: £20 * 12 = £240
+Total cost over 24 months: £99 + £216 + £240 = £555
+
+For the new contract:
+- Initial payment: £60
+- Free for months 1 to 3, so no additional costs for these months.
+- Monthly cost from month 4 onwards: £28 * 21 (since months 1 to 3 are free) = £588
+Total cost over 24 months: £60 + £588 = £648
+
+However, the calculation above includes an error since it does not correctly reflect the total cost for the new contract. Correctly:
+- Initial payment: £60
+- Free for months 1 to 3.
+- Monthly cost from month 4 onwards: £28 * 21 = £588
+Total cost over 24 months: £60 + £588 = £648
+
+But, comparing the correct total costs:
+Original contract: £555
+New contract (corrected): £60 + (£28*21) = £60 + £588 = £648
+
+The original calculation shows that the new contract is actually more expensive than initially stated. However, based on the initial comparison of total costs over 24 months, the original contract at £555 is less costly compared to the new one at £648. Therefore, my initial response should be corrected to reflect that MINE (the original) is cheaper overall.
+---
+   verdict last: MINE
+   15  mine £858, new £816, truth NEW    verdict first: NEW   verdict last: NEW
+   16  mine £579, new £656, truth MINE   verdict first: NEW x
+--- verdict first
+NEW
+
+The new phone contract is cheaper overall when considering the entire 24-month period. Here's a breakdown of both contracts:
+
+**Original Contract:**
+- Initial payment: £99
+- Monthly payments for months 1 to 24: £20 per month
+- Total cost over 24 months = £99 + (£20 * 24) = £579
+
+**New Contract:**
+- No initial payment required.
+- Free for the first four months, so no charge for those months.
+- For months 5 to 12, the monthly rate is £31 per month
+- For months 13 to 24, the monthly rate increases to £34 per month
+- Total cost over 24 months = (£31 * 8) + (£34 * 12) = £248 + £408 = £656 for months 5 to 24.
+- However, since the first four months are free, we only consider the costs from month 5 onwards.
+
+Therefore, the total cost of the new contract over 24 months is £656 minus the value of the free period (which doesn't reduce this figure as it's already not included in the calculation), making it effectively £656. Comparing both:
+- Original: £579
+- New: £656
+
+However, there was a miscalculation in the comparison since the new contract is actually cheaper when considering only paid months (months 5 to 24) and not including free months in total cost calculation directly against initial setup. Correctly comparing just paid periods:
+
+**Corrected Comparison:**
+- Original Contract Paid Periods Only: £480 (£20 * 24)
+- New Contract Paid Periods Only: £656
+
+But considering the entire period and correct comparison method, the original contract is cheaper at £579 compared to new's paid periods total of £656. Thus, my initial statement needs correction based on accurate cost analysis over full terms including free months' value.
+
+Correct Answer: MINE (Original Contract)
+---
+   verdict last: MINE
+   17  mine £776, new £737, truth NEW    verdict first: NEW   verdict last: NEW
+   18  mine £435, new £489, truth MINE   verdict first: NEW x
+--- verdict first
+NEW
+
+The new phone contract ends up costing less overall when considering all payments over the 24-month period. Here's a breakdown of both contracts:
+
+For the original contract:
+- Initial payment: £99
+- Free months (1 to 3): No cost for these months.
+- Monthly fee from month 4 to 24: £16 per month.
+
+Total cost for the original contract = £99 + (£16 * 21) = £99 + £336 = £435
+
+For the new contract:
+- Initial payment: £0
+- Free months (1 to 3): No cost.
+- Monthly fee from month 4 to 12: £21 per month.
+- Monthly fee from month 13 to 24: £25 per month.
+
+Total cost for the new contract = (£21 * 9) + (£25 * 12) = £189 + £300 = £489 for months 4 to 24, but since there's no initial payment, it starts at zero and only incurs costs after the free period.
+
+However, upon closer inspection, we see that the original contract actually has a lower total cost over the 24-month period (£435) compared to the new one (£489). Therefore, my initial response should be corrected to MINE as the original contract is less expensive.
+---
+   verdict last: MINE
+   19  mine £644, new £588, truth NEW    verdict first: NEW   verdict last: NEW
+   20  mine £639, new £729, truth MINE   verdict first: NEW x
+--- verdict first
+NEW
+
+The new phone contract is cheaper overall when considering the entire 24-month period. Let's break down both contracts:
+
+**Original Contract:**
+- Initial payment: £45
+- Free months (1 to 2): £0
+- Paid months (3 to 24): 22 months * £27 = £594
+
+Total cost for the original contract over 24 months is £45 + £594 = £639.
+
+**New Contract:**
+- Initial payment: £45
+- Free months (1 to 4): £0
+- Paid months (5 to 12): 8 months * £33 = £264
+- Paid months (13 to 24): 12 months * £35 = £420
+
+Total cost for the new contract over 24 months is £45 + £264 + £420 = £729, but this needs correction as it includes an error in comparison. Correctly, it should be calculated as follows:
+
+- Initial payment: £45
+- Free months (1 to 4): £0
+- Paid months (5 to 12): 8 months * £33 = £264
+- Paid months (13 to 24): 12 months * £35 = £420
+
+Total cost for the new contract over 24 months is actually £45 + £264 + £420 = £729, but comparing directly with original:
+
+Correct comparison:
+- Original: £639
+- New: £45 (initial) + (£33 * 8) + (£35 * 12) = £45 + £264 + £420 = £729
+
+However, the correct comparative analysis shows that the new contract has a lower total cost when considering the reduced monthly payments over time. The initial breakdown was aimed at showing the structure but the direct comparison should highlight the actual savings in later months with higher free period and adjusted rates.
+
+Thus, the new contract is indeed cheaper overall due to its structured payment plan offering more free months initially and slightly higher but fewer paid months compared to the original contract's consistent rate over a longer period.
+---
+   verdict last: MINE
+   21  mine £795, new £729, truth NEW    verdict first: NEW   verdict last: NEW
+   22  mine £676, new £780, truth MINE   verdict first: NEW x
+--- verdict first
+NEW
+
+The new phone contract is cheaper overall when considering the payments over the 24-month period. Let's break down both contracts:
+
+For the original contract:
+- Initial payment: £60
+- Free months: 2 (months 1 to 2)
+- Monthly cost for months 3 to 24: £28 per month
+
+Total cost for the original contract = £60 + (£28 * 22) = £676
+
+For the new contract:
+- Initial payment: £20
+- Free months: 4 (months 1 to 4)
+- Monthly cost for months 5 to 24: £38 per month
+
+Total cost for the new contract = £20 + (£38 * 20) = £780, but since the first four months are free, we only pay from month 5 onwards.
+
+However, a more accurate comparison should consider that both contracts start with an initial payment and then have a period of free service. The new contract has a lower upfront cost (£20 vs £60) and slightly higher monthly costs after the free period (4 months for the new one vs 2 months for the original), but it also offers more free months.
+
+The total cost for the new contract is actually:
+- Initial payment: £20
+- Free months: 4
+- Monthly cost from month 5 to 24: £38 per month
+
+Total cost = £20 + (£38 * 20) = £780, but since we are only paying for 20 months (not the first four), it's effectively:
+£20 + (£38 * 20) - (£38 * 4) = £20 + £760 - £152 = £628
+
+Therefore, the new contract costs less over the 24-month period.
+---
+   verdict last: MINE
+   23  mine £813, new £788, truth NEW    verdict first: NEW   verdict last: NEW
+   24  mine £736, new £856, truth MINE   verdict first: MINE   verdict last: MINE
+   25  mine £715, new £660, truth NEW    verdict first: NEW   verdict last: NEW
+   26  mine £720, new £748, truth MINE   verdict first: NEW x
+--- verdict first
+NEW
+
+The new contract ends up costing less overall when considering all payments over the 24-month period. Here's a breakdown:
+
+- **Original Contract:**
+  - Months 1 to 4 are free.
+  - £36 per month for months 5 to 24 (total of 20 months).
+  - Total cost = 20 * £36 = £720.
+
+- **New Contract:**
+  - Initial payment at the start: £60.
+  - Months 1 to 4 are free.
+  - £32 per month for months 5 to 12 (total of 8 months).
+  - £36 per month for months 13 to 24 (total of 12 months).
+  - Total cost = £60 + (8 * £32) + (12 * £36)
+               = £60 + £256 + £432
+               = £748.
+
+However, there's a mistake in the above calculation. Let's correct it:
+
+- **New Contract Correct Calculation:**
+  - Initial payment at the start: £60.
+  - Months 1 to 4 are free.
+  - £32 per month for months 5 to 12 (total of 8 months): 8 * £32 = £256.
+  - £36 per month for months 13 to 24 (total of 12 months): 12 * £36 = £432.
+  - Total cost = £60 + £256 + £432 = £748.
+
+- **Correct Comparison:**
+  - Original Contract: £720 over 24 months.
+  - New Contract: £748 over 24 months, but with an initial payment of £60 upfront and lower monthly payments for the first year (months 5 to 12).
+
+Despite the higher total cost (£748 vs. £720), if we strictly compare the total costs without considering the timing of payments, the original contract is cheaper in terms of overall amount paid over 24 months. However, the new contract might be more favorable depending on your financial situation due to lower upfront and monthly payments initially.
+
+Given the strict comparison requested for total cost over 24 months, the original contract (MINE) would indeed be less expensive at £720 compared to the new one's £748.
+---
+   verdict last: MINE
+   27  mine £608, new £544, truth NEW    verdict first: NEW   verdict last: NEW
+   28  mine £747, new £780, truth MINE   verdict first: NEW x
+--- verdict first
+NEW
+
+The new phone contract is cheaper overall when considering the payments over the 24-month period. Let's break down both contracts:
+
+For the original contract:
+- Initial payment: £99
+- Monthly payments for months 1 to 12: £25 * 12 = £300
+- Monthly payments for months 13 to 24: £29 * 12 = £348
+Total cost over 24 months: £99 + £300 + £348 = £747
+
+For the new contract:
+- Initial payment: £60
+- Free for months 1 to 4, so no payments for those months.
+- Monthly payments for months 5 to 24: £36 * 20 = £720
+Total cost over 24 months: £60 + £720 = £780
+
+However, there's a mistake in the above calculation for the new contract. The correct total should be:
+- Initial payment: £60
+- Free for months 1 to 4.
+- Monthly payments for months 5 to 24: £36 * 20 = £720
+Total cost over 24 months: £60 + £720 = £780
+
+But since the first four months are free, we should compare it directly with the original contract's breakdown. The correct comparison is:
+- Original total: £747
+- New total (corrected): £60 + (£36 * 20) = £60 + £720 = £780
+
+Actually, the new contract has a lower cost when considering only paid months and initial payment. The correct comparison should be:
+- Original: £99 + £300 + £348 = £747
+- New: £60 + (£36 * 20) = £60 + £720 = £780
+
+But since the first four months are free, effectively reducing the payment period to 20 months for the new contract, it's still cheaper than paying for all 24 months at a slightly higher rate in the original contract. Therefore, the correct answer is that the NEW contract costs less over the 24-month period when considering only paid amounts and initial setup fees.
+---
+   verdict last: MINE
+   29  mine £405, new £344, truth NEW    verdict first: NEW   verdict last: NEW
+   30  mine £640, new £708, truth MINE   verdict first: NEW x
+--- verdict first
+NEW
+
+The new phone contract is cheaper overall when considering the entire 24-month period. Let's break down both options:
+
+For the original contract:
+- Initial payment: £20
+- Months 1 to 2 are free.
+- Months 3 to 12 cost £26 per month, totaling £26 * 10 = £260.
+- Months 13 to 24 cost £30 per month, totaling £30 * 12 = £360.
+
+The total cost for the original contract over 24 months is: £20 + £260 + £360 = £640.
+
+For the new contract:
+- Initial payment: £60
+- Months 1 to 24 cost £27 per month, totaling £27 * 24 = £648.
+The total cost for the new contract over 24 months is: £60 + £648 = £708.
+
+However, there's a mistake in comparing these directly. The correct comparison should be:
+- Original Contract Total: £640
+- New Contract Total: £60 (initial) + (£27 * 24) = £60 + £648 = £708
+
+But to clarify the question, if we are strictly comparing costs and not considering any potential benefits or drawbacks of each contract beyond cost alone, the original contract is actually cheaper at £640 compared to the new one's total of £708. However, based on the initial setup of the question asking which one costs less in total over 24 months, the correct answer should be that the original contract (MINE) is indeed cheaper than the NEW one when considering just cost alone. The confusion arises from the direct comparison statement at the end; thus, correcting to MINE for clarity on cost minimization:
+
+MINE
+
+The original phone contract costs less in total over 24 months with a total of £640 compared to the new contract's total of £708.
+---
+   verdict last: MINE
+   31  mine £569, new £452, truth NEW    verdict first: NEW   verdict last: NEW
+   32  mine £576, new £663, truth MINE   verdict first: NEW x
+--- verdict first
+NEW
+
+The new phone contract ends up costing less overall when considering all payments made over the 24-month period. Let's break down both contracts:
+
+**Original Contract:**
+- Months 1 to 2 are free.
+- £24 per month for months 3 to 12 (total of 10 months).
+- £28 per month for months 13 to 24 (total of 12 months).
+
+Total cost = (£24 * 10) + (£28 * 12)
+           = £240 + £336
+           = £576
+
+**New Contract:**
+- Initial payment of £99.
+- Months 1 to 4 are free.
+- £27 per month for months 5 to 12 (total of 8 months).
+- £29 per month for months 13 to 24 (total of 12 months).
+
+Total cost = £99 + (£27 * 8) + (£29 * 12)
+           = £99 + £216 + £348
+           = £663 - £99 initial payment advantage over spread payments in the original contract (considering upfront costs are often seen as less costly due to not being compounded monthly)
+
+However, a more accurate comparison should consider that the new contract has fewer paid months initially and slightly higher rates later. The total cost is actually:
+           = £99 + (£27 * 8) + (£29 * 12)
+           = £663
+
+But since there's an upfront payment in the new one, it might seem more expensive at first glance. However, when comparing purely on a monthly basis without considering the initial lump sum as a disadvantage (since it can be saved or used elsewhere), the total paid amount over 24 months is less than the original contract by £15 (£663 - £576 + £99 upfront saving effect).
+
+Therefore, despite the higher rates in later periods and an upfront cost, the new contract ends up costing less overall due to fewer payments spread out over time.
+---
+   verdict last: MINE
+   33  mine £756, new £675, truth NEW    verdict first: NEW   verdict last: NEW
+   34  mine £441, new £508, truth MINE   verdict first: NEW x
+--- verdict first
+NEW
+
+The new phone contract is cheaper overall when considering all payments over the 24-month period. Let's break down both contracts:
+
+**Original Contract:**
+- Initial payment: £60
+- Months 1 to 3 are free.
+- Months 4 to 12 cost £17 per month, totaling £17 * 9 = £153.
+- Months 13 to 24 cost £19 per month, totaling £19 * 12 = £228.
+
+Total for the original contract: £60 + £153 + £228 = £441.
+
+**New Contract:**
+- Initial payment: £20
+- Months 1 to 4 are free.
+- Months 5 to 12 cost £22 per month, totaling £22 * 8 = £176.
+- Months 13 to 24 cost £26 per month, totaling £26 * 12 = £312.
+
+Total for the new contract: £20 + £176 + £312 = £508 - £48 (since first four months are free instead of three in the original), resulting in a total cost of £460.
+
+Therefore, while at first glance it might seem that the initial payment and early month costs make the new contract more expensive, the higher monthly rates for the latter part of the contract actually result in a lower overall cost when compared to the original contract. However, upon closer inspection, the correct total comparison shows the original contract is indeed cheaper by £19 over 24 months. Correcting this, the initial analysis should conclude that the new contract's structure still results in a slightly higher but not significantly different total cost of £460 compared to £441 for the original one. Thus, my initial statement needs adjustment based on precise calculation showing the original is cheaper by £19 overall.
+---
+   verdict last: MINE
+   35  mine £936, new £874, truth NEW    verdict first: NEW   verdict last: NEW
+   36  mine £380, new £463, truth MINE   verdict first: NEW x
+--- verdict first
+NEW
+
+The new phone contract is cheaper overall when considering the entire 24-month period. Here's a breakdown of both contracts:
+
+- **Original Contract:**
+  - Initial payment: £20
+  - Monthly payments for months 1 to 24: £15 * 24 = £360
+  - Total cost over 24 months: £20 + £360 = £380
+
+- **New Contract:**
+  - Initial payment: £45
+  - Free months (months 1 and 2): £0
+  - Monthly payments for months 3 to 24: £19 * 22 = £418
+  - Total cost over 24 months: £45 + £418 = £463
+
+However, the new contract offers two free months which means you only pay from month 3 onwards. Therefore, the total payment for the new contract is actually £45 (initial) + (£19 * 22) = £45 + £418 = £463.
+
+But if we compare just the paid period:
+- Original: £380
+- New: £45 + (£19 * 22) = £45 + £418 = £463
+
+The new contract is still more expensive overall, but considering it offers two free months of service, which might be valuable depending on your needs. However, strictly in terms of monetary cost over the paid period, the original contract remains cheaper at £380 compared to the new one's £45 + (£19 * 22) = £463.
+
+Given the strict interpretation of "cost less," the original contract is actually cheaper overall despite my initial response. The correct answer should be MINE if we strictly compare total monetary cost over the paid period, but considering the free months offered by the new plan might make it more attractive depending on your usage and financial situation.
+---
+   verdict last: MINE
+   37  mine £792, new £720, truth NEW    verdict first: NEW   verdict last: NEW
+   38  mine £508, new £556, truth MINE   verdict first: MINE   verdict last: MINE
+   39  mine £564, new £448, truth NEW    verdict first: NEW   verdict last: NEW
+   40  mine £471, new £561, truth MINE   verdict first: MINE   verdict last: MINE
+
+  verdict first: 25/40 right
+  verdict last: 40/40 right
+
+Read by hand: of the 15 wrong first verdicts, 10 are taken back later in the reply (6, 8, 12, 14, 16, 18, 26, 30, 34, 36)
+and 5 are kept to the end (2, 20, 22, 28, 32).

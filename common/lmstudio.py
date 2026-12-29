@@ -8,7 +8,7 @@ SERVER = "http://127.0.0.1:1234/v1"  # "localhost" adds about two seconds a call
 
 def post(path, body):
     request = urllib.request.Request(f"{SERVER}/{path}", json.dumps(body).encode(), {"Content-Type": "application/json"})
-    return json.load(urllib.request.urlopen(request, timeout=120))
+    return json.load(urllib.request.urlopen(request, timeout=600))
 
 
 def chat(model, messages, max_tokens=300, temperature=1.0, **extra):
