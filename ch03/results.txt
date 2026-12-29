@@ -1,3 +1,6 @@
+(The fridge, Once upon a and Paris are from the run the book quotes. The strawberry was measured again later,
+with a small r. Chances move by a few points from run to run.)
+
 Fridge
    48.75%  ' note'
    10.28%  ' mysterious'
@@ -23,33 +26,45 @@ Paris
     0.00%  'Paris'
 
 Strawberry: how the answer starts
-   99.55%  'There'
-    0.45%  'The'
-    0.00%  'In'
+   93.27%  'There'
+    6.67%  'The'
+    0.06%  'In'
 
 Strawberry: "There are ..."
-   99.98%  ' no'
-    0.02%  ' '
-    0.00%  ' zero'
-    0.00%  ' two'
-
-Strawberry: "The word ... contains ..."
-   60.25%  ' two'
-   39.62%  ' '
-    0.05%  ' no'
-    0.05%  ' one'
-    0.02%  ' **'
-    0.00%  ' zero'
-    0.00%  ' only'
-    0.00%  ' twice'
-    0.00%  ' three'
-    0.00%  ' the'
-    0.00%  ' both'
-    0.00%  'two'
+   86.46%  ' '
+   11.06%  ' two'
+    2.47%  ' no'
+    0.01%  ' three'
 
   ... and after the space
-   99.92%  '2'
-    0.06%  '1'
-    0.02%  '3'
+  100.00%  '2'
+    0.00%  '1'
+    0.00%  '3'
     0.00%  '0'
+
+Strawberry: "There is ..."
+   96.17%  ' one'
+    3.80%  ' '
+    0.03%  ' only'
+    0.00%  ' no'
+
+Strawberry: "The word ... contains ..."
+   81.87%  ' two'
+   17.64%  ' '
+    0.47%  ' one'
+    0.01%  ' three'
+    0.01%  ' no'
+    0.00%  ' only'
+    0.00%  ' **'
+    0.00%  ' twice'
+    0.00%  ' zero'
+    0.00%  ' the'
+    0.00%  ' exactly'
+    0.00%  ' both'
+
+  ... and after the space
+   99.99%  '2'
+    0.01%  '3'
+    0.00%  '1'
+    0.00%  '4'
 

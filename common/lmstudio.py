@@ -4,6 +4,9 @@ import math
 import urllib.request
 
 SERVER = "http://127.0.0.1:1234/v1"  # "localhost" adds about two seconds a call on Windows
+NO_PENALTY = 1.0  # LM Studio's default, 1.1, discourages words already used, which changes the answers.
+# The "responses" address below ignores this setting. The chances it reports are the model's own, but the
+# token it picks still feels the penalty.
 
 
 def post(path, body):
@@ -15,7 +18,8 @@ def chat(model, messages, max_tokens=300, temperature=1.0, **extra):
     """Send a conversation, or a single question, and return the reply message."""
     if isinstance(messages, str):
         messages = [{"role": "user", "content": messages}]
-    body = {"model": model, "messages": messages, "max_tokens": max_tokens, "temperature": temperature, **extra}
+    body = {"model": model, "messages": messages, "max_tokens": max_tokens, "temperature": temperature,
+            "repeat_penalty": NO_PENALTY, **extra}
     return post("chat/completions", body)["choices"][0]["message"]
 
 

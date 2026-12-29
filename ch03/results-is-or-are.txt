@@ -1,0 +1,48 @@
+qwen2.5-14b-instruct, asked 100 times at temperature 1: How many r's are in the word "strawberry"?
+
+  said 2: 60 times
+  said no: 40 times
+  began 'There are': 100 times
+
+Chances at the start
+   96.50%  'There'
+    3.49%  'The'
+    0.02%  'In'
+    0.00%  'To'
+    0.00%  'Let'
+
+Chances after 'There'
+   97.46%  ' are'
+    2.54%  ' is'
+    0.00%  ' aren'
+    0.00%  "'s"
+    0.00%  ' Are'
+
+Chances after 'There are'
+   66.68%  ' '
+   26.85%  ' no'
+    6.46%  ' two'
+    0.01%  ' three'
+    0.00%  ' zero'
+
+Chances after 'There are '
+  100.00%  '2'
+    0.00%  '1'
+    0.00%  '3'
+    0.00%  '0'
+    0.00%  '4'
+
+Chances after 'There is'
+   93.38%  ' one'
+    6.60%  ' '
+    0.02%  ' only'
+    0.00%  ' no'
+    0.00%  ' neither'
+
+Chances after 'There is '
+  100.00%  '1'
+    0.00%  '2'
+    0.00%  '0'
+    0.00%  '3'
+    0.00%  '１'
+

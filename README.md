@@ -22,9 +22,10 @@ OpenAI's published tokenizers.
 
 | Script | What it shows | Needs |
 |---|---|---|
-| `ch01/ask.py` | The strawberry question asked 15 times, then "Are you sure?" | LM Studio |
+| `ch01/ask.py` | The strawberry question asked 15 times, then "Are you sure?" 20 times | LM Studio |
 | `ch02/tokens.py` | Checks the token splits, numbers and counts in the chapter | Nothing extra |
 | `ch03/next_token.py` | Next-token chances for the fridge, *Once upon a*, Paris and strawberry | LM Studio |
+| `ch03/is_or_are.py` | The strawberry question asked 100 times, and how *There are* or *There is* changes the number | LM Studio |
 | `ch03/capital_r.py` | Whether asking about R or r changes the answer | LM Studio |
 | `ch04/embeddings.py` | Neighbours of *strawberry*, king − man + woman, and whether a word's vector gives away its R's | Llama file |
 | `ch05/attention.py` | Where *bank* looks, the two banks parting, an induction head, the spelled-out strawberry | Llama file |
@@ -36,6 +37,7 @@ OpenAI's published tokenizers.
 | `ch07/multiplying.py` | Three-digit multiplication, blurted out and then worked out | LM Studio |
 | `ch07/verdict_last.py` | Phone contracts compared with the verdict first, then with the verdict last | LM Studio |
 | `ch07/reasoning.py` | A reasoning model thinking about the strawberry before it answers | LM Studio |
+| `ch07/regular_vs_reasoning.py` | A regular model and a reasoning model asked the same plain questions, with no advice on how to work | LM Studio |
 | `ch08/confidence.py` | How sure the model is against how often it's right, and a novel that doesn't exist | LM Studio |
 | `ch08/calibration.py` | Whether "90% sure" means right nine times in ten, over 160 sums | LM Studio |
 | `ch08/making_things_up.py` | Invented books, permission not to know, answering from notes, and backing down | LM Studio |
@@ -54,7 +56,7 @@ ChatGPT, Gemini, Grok and Perplexity.
 
 - **LM Studio:** load Qwen2.5-14B-Instruct (Q4_K_M) with the identifier `qwen2.5-14b-instruct`
   and start the local server on port 1234. `ch07/reasoning.py` uses DeepSeek-R1-Distill-Llama-8B,
-  with the identifier `deepseek-r1-distill-llama-8b`. To try another model, pass its identifier:
+  with the identifier `deepseek-r1-distill-llama-8b`, and `ch07/regular_vs_reasoning.py` is run once with each. To try another model, pass its identifier:
   `python ch03/next_token.py other-model`.
 - **Llama file:** Llama 3.2 1B Instruct as an 8-bit (Q8_0) GGUF. It's found automatically in
   LM Studio's default models folder. Otherwise, set `LLAMA_GGUF` to its path.
@@ -71,6 +73,10 @@ ChatGPT, Gemini, Grok and Perplexity.
 - **The tiny model won't write exactly the same text twice.** GPU sums can be added up in a
   slightly different order each time, and over hundreds of steps those tiny differences grow.
   `results-book-run.txt` is the run the book quotes. The `-rerun` files are from a second one.
+- **LM Studio's repeat penalty is switched off.** By default, it nudges a model away from words it has
+  already used, which changes letter counting a lot. The saved results in `ch05` and `ch08`, and those for
+  `injection.py` and `rag_answer.py` in `ch09`, are from first runs made with it on. `ch08/confidence.py` and
+  the other tests that read chances can't switch it off for the words the model picks.
 - **How you ask matters.** In `ch07/counting.py`, the first "work it out" prompt didn't help at
   all, and a more careful one was added afterwards. Both are kept.
 - **Some scoring was checked by hand.** In `ch08/summaries.py`, the script marks one correct answer as

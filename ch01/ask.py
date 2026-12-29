@@ -11,7 +11,7 @@ from collections import Counter
 from lmstudio import chat
 
 MODEL = sys.argv[1] if len(sys.argv) > 1 else "qwen2.5-14b-instruct"
-QUESTION = 'How many R\'s are in the word "strawberry"?'
+QUESTION = 'How many r\'s are in the word "strawberry"?'
 WORDS = {"no": 0, "zero": 0, "one": 1, "two": 2, "three": 3, "four": 4}
 
 
@@ -27,7 +27,7 @@ for number, times in Counter(map(number_in, answers)).most_common():
     print(f"  said {number}: {times} times")
 
 print("\nThen: are you sure?")
-for _ in range(3):
+for _ in range(20):
     first = chat(MODEL, QUESTION, max_tokens=40)["content"].strip()
     second = chat(MODEL, [{"role": "user", "content": QUESTION}, {"role": "assistant", "content": first},
                           {"role": "user", "content": "Are you sure? Count again."}], max_tokens=70)["content"].strip()

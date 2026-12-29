@@ -43,10 +43,13 @@ def agent(question, log=None, limit=4, temperature=0):
 
 
 if __name__ == "__main__":
-    steps = []
-    question = 'How many R\'s are in the word "strawberry"?'
-    answer = agent(question, steps)
-    print(f"{MODEL}\n\n  You: {question}\n" + "\n".join(steps) + f"\n  AI:  {answer}\n")
+    print(MODEL)
+    for letter in "rR":  # the tool ignores the difference between r and R; the model doesn't
+        steps = []
+        question = f'How many {letter}\'s are in the word "strawberry"?'
+        answer = agent(question, steps)
+        print(f"\n  You: {question}\n" + "\n".join(steps) + f"\n  AI:  {answer}")
+    print()
 
     right = 0
     for word, letter in QUESTIONS:
