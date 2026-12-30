@@ -21,6 +21,23 @@ Token numbers in GPT-4
   ok  'aw': [675]
   ok  'berry': [15717]
   ok  ' strawberry': [73700]
+  ok  'app': [680]
+  ok  ' unh': [31175]
+  ok  'appiness': [67391]
+  ok  ' unhappy': [43251]
+
+How GPT-4's tokenizer glues ' unhappiness' together (tile number, then the pieces)
+         258   |u|n|h|a|p|p|in|e|s|s
+         288   |u|n|h|a|p|p|in|es|s
+         359   |un|h|a|p|p|in|es|s
+         391   |un|h|ap|p|in|es|s
+         434   |un|h|ap|p|in|ess
+         653   un|h|ap|p|in|ess
+         680   un|h|app|in|ess
+        1918   un|h|app|iness
+       31175   unh|app|iness
+       67391   unh|appiness
+  ok  ' unha' is a tile: False
 
 Berries with a space in front: tokens in GPT-2, GPT-4 and GPT-4o
       ' raspberry': [' raspberry', ' raspberry', ' raspberry']

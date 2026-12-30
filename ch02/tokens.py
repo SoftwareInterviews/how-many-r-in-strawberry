@@ -50,8 +50,21 @@ for encoding, text, expected in [
     check(f"{NAMES[encoding]} {text!r}", "|".join(pieces(encoding, text)), expected)
 
 print("\nToken numbers in GPT-4")
-for text, expected in [("str", 496), ("aw", 675), ("berry", 15717), (" strawberry", 73700)]:
+for text, expected in [("str", 496), ("aw", 675), ("berry", 15717), (" strawberry", 73700),
+                       ("app", 680), (" unh", 31175), ("appiness", 67391), (" unhappy", 43251)]:
     check(repr(text), GPT4.encode(text), [expected])
+
+print("\nHow GPT-4's tokenizer glues ' unhappiness' together (tile number, then the pieces)")
+ranks = {GPT4.decode_single_token_bytes(i): i for i in range(100256)}
+parts = [bytes([b]) for b in " unhappiness".encode()]
+while True:
+    pairs = [(ranks[a + b], i) for i, (a, b) in enumerate(zip(parts, parts[1:])) if a + b in ranks]
+    if not pairs:
+        break
+    number, i = min(pairs)
+    parts[i:i + 2] = [parts[i] + parts[i + 1]]
+    print(f"      {number:>6}  " + "|".join(p.decode() for p in parts))
+check("' unha' is a tile", b" unha" in ranks, False)
 
 print("\nBerries with a space in front: tokens in GPT-2, GPT-4 and GPT-4o")
 for word in (" raspberry", " blueberry", " strawberry"):

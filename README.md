@@ -23,7 +23,7 @@ OpenAI's published tokenizers.
 | Script | What it shows | Needs |
 |---|---|---|
 | `ch01/ask.py` | The strawberry question asked 15 times, then "Are you sure?" 20 times | LM Studio |
-| `ch02/tokens.py` | Checks the token splits, numbers and counts in the chapter | Nothing extra |
+| `ch02/tokens.py` | Checks the token splits, numbers and counts in the chapter, and shows how *unhappiness* is glued together | Nothing extra |
 | `ch03/next_token.py` | Next-token chances for the fridge, *Once upon a*, Paris and strawberry | LM Studio |
 | `ch03/is_or_are.py` | The strawberry question asked 100 times, and how *There are* or *There is* changes the number | LM Studio |
 | `ch03/capital_r.py` | Whether asking about R or r changes the answer | LM Studio |
