@@ -2,20 +2,21 @@
 import re
 import sys
 from collections import Counter
-from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "common"))
 sys.stdout.reconfigure(encoding="utf-8")
 
-from lmstudio import chat, next_tokens, show
+from lmstudio import chat, next_tokens, show, start_fresh
 
 MODEL = sys.argv[1] if len(sys.argv) > 1 else "qwen2.5-14b-instruct"
 TRIES = 100
 QUESTION = 'How many r\'s are in the word "strawberry"?'
 
-with ThreadPoolExecutor(4) as pool:
-    replies = list(pool.map(lambda _: chat(MODEL, QUESTION, 24)["content"], range(TRIES)))
+replies = []
+for _ in range(TRIES):
+    start_fresh(MODEL)
+    replies.append(chat(MODEL, QUESTION, 16)["content"])
 numbers = [re.search(r"\b(no|one|two|three|four|\d+)\b", reply.lower()) for reply in replies]
 print(f"{MODEL}, asked {TRIES} times at temperature 1: {QUESTION}\n")
 for number, n in Counter(m[1] if m else "?" for m in numbers).most_common():
@@ -24,4 +25,5 @@ for start, n in Counter(" ".join(reply.split()[:2]) for reply in replies).most_c
     print(f"  began {start!r}: {n} times")
 print()
 for so_far in (None, "There", "There are", "There are ", "There is", "There is "):
+    start_fresh(MODEL)
     show(f"Chances {'at the start' if so_far is None else f'after {so_far!r}'}", next_tokens(MODEL, QUESTION, so_far), 5)

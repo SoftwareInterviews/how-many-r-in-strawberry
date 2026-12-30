@@ -1,6 +1,7 @@
 """Talk to a model served by LM Studio, and see its next-token probabilities."""
 import json
 import math
+import random
 import urllib.request
 
 SERVER = "http://127.0.0.1:1234/v1"  # "localhost" adds about two seconds a call on Windows
@@ -12,6 +13,14 @@ NO_PENALTY = 1.0  # LM Studio's default, 1.1, discourages words already used, wh
 def post(path, body):
     request = urllib.request.Request(f"{SERVER}/{path}", json.dumps(body).encode(), {"Content-Type": "application/json"})
     return json.load(urllib.request.urlopen(request, timeout=600))
+
+
+def start_fresh(model):
+    """Ask something unrelated, so the server can't reuse its saved work on the last question.
+
+    Reused work shifts the chances: "no" after "There are" moved between 7% and 66% without this.
+    """
+    chat(model, [{"role": "system", "content": f"Note {random.random()}."}, {"role": "user", "content": "Name a river."}], 1)
 
 
 def chat(model, messages, max_tokens=300, temperature=1.0, **extra):

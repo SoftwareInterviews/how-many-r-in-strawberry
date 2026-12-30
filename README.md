@@ -79,6 +79,9 @@ ChatGPT, Gemini, Grok and Perplexity.
   already used, which changes letter counting a lot. The saved results in `ch05` and `ch08`, and those for
   `injection.py` and `rag_answer.py` in `ch09`, are from first runs made with it on. `ch08/confidence.py` and
   the other tests that read chances can't switch it off for the words the model picks.
+- **What the server did last matters.** LM Studio reuses its working from the last question, and that can
+  shift the chances a lot. The tests in `ch01` and `next_token.py` and `is_or_are.py` in `ch03` ask something
+  unrelated before each try to clear it. The others don't.
 - **How you ask matters.** In `ch07/counting.py`, the first "work it out" prompt didn't help at
   all, and a more careful one was added afterwards. Both are kept.
 - **Some scoring was checked by hand.** In `ch08/summaries.py`, the script marks one correct answer as

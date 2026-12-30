@@ -8,7 +8,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 import re
 from collections import Counter
 
-from lmstudio import chat
+from lmstudio import chat, start_fresh
 
 MODEL = sys.argv[1] if len(sys.argv) > 1 else "qwen2.5-14b-instruct"
 QUESTION = 'How many r\'s are in the word "strawberry"?'
@@ -21,14 +21,19 @@ def number_in(answer):
     return None if not found else WORDS.get(found[1], int(found[1]) if found[1].isdigit() else None)
 
 
-answers = [chat(MODEL, QUESTION, max_tokens=40)["content"].strip() for _ in range(15)]
+def ask():
+    start_fresh(MODEL)
+    return chat(MODEL, QUESTION, max_tokens=40)["content"].strip()
+
+
+answers = [ask() for _ in range(15)]
 print(f"{MODEL}, asked {len(answers)} times. The right answer is 3.")
 for number, times in Counter(map(number_in, answers)).most_common():
     print(f"  said {number}: {times} times")
 
 print("\nThen: are you sure?")
 for _ in range(20):
-    first = chat(MODEL, QUESTION, max_tokens=40)["content"].strip()
+    first = ask()
     second = chat(MODEL, [{"role": "user", "content": QUESTION}, {"role": "assistant", "content": first},
                           {"role": "user", "content": "Are you sure? Count again."}], max_tokens=70)["content"].strip()
     print(f"  You: {QUESTION}\n  AI:  {first}\n  You: Are you sure? Count again.\n  AI:  {second}\n")

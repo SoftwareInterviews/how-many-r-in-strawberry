@@ -26,15 +26,15 @@ Paris
     0.00%  'Paris'
 
 Strawberry: how the answer starts
-   93.27%  'There'
-    6.67%  'The'
-    0.06%  'In'
+   96.03%  'There'
+    3.96%  'The'
+    0.01%  'In'
 
 Strawberry: "There are ..."
-   86.46%  ' '
-   11.06%  ' two'
-    2.47%  ' no'
-    0.01%  ' three'
+   60.79%  ' '
+   36.75%  ' no'
+    2.45%  ' two'
+    0.00%  ' three'
 
   ... and after the space
   100.00%  '2'
@@ -43,24 +43,24 @@ Strawberry: "There are ..."
     0.00%  '0'
 
 Strawberry: "There is ..."
-   96.17%  ' one'
-    3.80%  ' '
-    0.03%  ' only'
+   95.14%  ' one'
+    4.84%  ' '
+    0.02%  ' only'
     0.00%  ' no'
 
 Strawberry: "The word ... contains ..."
-   81.87%  ' two'
-   17.64%  ' '
-    0.47%  ' one'
+   83.22%  ' two'
+   16.33%  ' '
+    0.41%  ' one'
+    0.03%  ' no'
     0.01%  ' three'
-    0.01%  ' no'
     0.00%  ' only'
     0.00%  ' **'
-    0.00%  ' twice'
     0.00%  ' zero'
+    0.00%  ' twice'
     0.00%  ' the'
     0.00%  ' exactly'
-    0.00%  ' both'
+    0.00%  'two'
 
   ... and after the space
    99.99%  '2'
