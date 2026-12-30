@@ -73,6 +73,8 @@ ChatGPT, Gemini, Grok and Perplexity.
 - **The tiny model won't write exactly the same text twice.** GPU sums can be added up in a
   slightly different order each time, and over hundreds of steps those tiny differences grow.
   `results-book-run.txt` is the run the book quotes. The `-rerun` files are from a second one.
+- **Chapter 1's size was counted from the book's own source file,** which isn't in this repo: 1,893 words,
+  11,097 characters, and 2,477 tokens with GPT-4's tokenizer (29 December 2026). Chapter 2 rounds these.
 - **LM Studio's repeat penalty is switched off.** By default, it nudges a model away from words it has
   already used, which changes letter counting a lot. The saved results in `ch05` and `ch08`, and those for
   `injection.py` and `rag_answer.py` in `ch09`, are from first runs made with it on. `ch08/confidence.py` and
