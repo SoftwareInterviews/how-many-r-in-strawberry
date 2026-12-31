@@ -2,6 +2,10 @@
 
 The code behind *How Many R's in Strawberry?*, a free, plain-English book about how AI chatbots work.
 
+**Read the book, free:** [PDF](https://github.com/SoftwareInterviews/how-many-r-in-strawberry/releases/latest/download/how-many-rs-in-strawberry.pdf) for computers and printing, or [EPUB](https://github.com/SoftwareInterviews/how-many-r-in-strawberry/releases/latest/download/how-many-rs-in-strawberry.epub) for phones and e-readers.
+
+Found a mistake in the book or the code? Please [open an issue](https://github.com/SoftwareInterviews/how-many-r-in-strawberry/issues).
+
 The book makes a lot of small claims: how a word is cut into tokens, what a model expects to come
 next, how often it miscounts letters. These are the experiments behind them, in folders by chapter,
 so you can check them or try your own. Each `results*.txt` file is a saved record of what happened.
