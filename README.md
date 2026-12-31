@@ -1,10 +1,20 @@
 # How Many R's in Strawberry?
 
-The code behind *How Many R's in Strawberry?*, a free, plain-English book about how AI chatbots work.
+Some of the world's most capable AI systems couldn't count the *r*'s in *strawberry*. They could solve calculus. They got this wrong, and they were sure about it.
 
-**Read the book, free:** [PDF](https://github.com/SoftwareInterviews/how-many-r-in-strawberry/releases/latest/download/how-many-rs-in-strawberry.pdf) for computers and printing, or [EPUB](https://github.com/SoftwareInterviews/how-many-r-in-strawberry/releases/latest/download/how-many-rs-in-strawberry.epub) for phones and e-readers.
+This free book explains why. It also uses that one silly question as a keyhole, to look inside the strange and fascinating world of large language models (LLMs), the technology behind AI chatbots. Companies are spending billions on it. Wall Street is betting trillions on it. It still tripped over a fruit.
+
+It's for anyone curious. You don't need maths, computing or science.
+
+**[See what's inside](https://softwareinterviews.com/strawberry/)**, or go straight to it:
+
+- **[PDF](https://github.com/SoftwareInterviews/how-many-r-in-strawberry/releases/latest/download/how-many-r-in-strawberry.pdf):** best on a computer or tablet, and for printing.
+- **[EPUB](https://github.com/SoftwareInterviews/how-many-r-in-strawberry/releases/latest/download/how-many-r-in-strawberry.epub):** best on an e-reader or phone. Opens in Books on an iPhone.
+- **[Podcast](https://github.com/SoftwareInterviews/how-many-r-in-strawberry/releases/latest/download/how-many-r-in-strawberry-podcast.mp3):** a 21-minute chat about the book, by two AI voices made with Google's NotebookLM. Neither has ever tasted a strawberry.
 
 Found a mistake in the book or the code? Please [open an issue](https://github.com/SoftwareInterviews/how-many-r-in-strawberry/issues).
+
+## The code behind the book
 
 The book makes a lot of small claims: how a word is cut into tokens, what a model expects to come
 next, how often it miscounts letters. These are the experiments behind them, in folders by chapter,
