@@ -19,6 +19,8 @@ def start_fresh(model):
     """Ask something unrelated, so the server can't reuse its saved work on the last question.
 
     Reused work shifts the chances: "no" after "There are" moved between 7% and 66% without this.
+    It helps, but it isn't a full cure. Other settings, such as how many questions LM Studio can take
+    at once, still move that figure. A question this finely balanced tips on tiny rounding differences.
     """
     chat(model, [{"role": "system", "content": f"Note {random.random()}."}, {"role": "user", "content": "Name a river."}], 1)
 
